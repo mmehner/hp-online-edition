@@ -1,4 +1,4 @@
-<1-x-2>{\bfseries \selectlanguage {iast}*}\ekdsep {\selectlanguage {english}These passages are found after X4.116 in \getsiglum {E4}. For their locations in \getsiglum {V3} and \getsiglum {J6} see the introduction p.\,\hpref {87}.}</1-x-2>
+<1-x-2>{\bfseries \selectlanguage {iast}*}\ekdsep {\selectlanguage {english}These passages are found after X4.116 in \getsiglum {E4}. For their locations in \getsiglum {V3} and \getsiglum {J6}, see the introduction p.\,\pageref {MD:PiOmega}.}</1-x-2>
 <1-x-1>{\selectlanguage {english}\color {blue}\bfseries \LRnum {Kj.1c}~}{\bfseries \selectlanguage {sanskrit}ālokanān} \getsiglum {J6}\ekdsep </1-x-1>
 <1-x-1>{\selectlanguage {sanskrit}alokanān} \getsiglum {E4}</1-x-1>
 <1-x-1>\ekdsubsep {\selectlanguage {sanskrit}ālokyanāt} \getsiglum {V3}</1-x-1>
@@ -26,15 +26,15 @@
 <4-x-1>{\selectlanguage {sanskrit}māsāt} \getsiglum {E4,V3}</4-x-1>
 <4-x-1>\hskip 0.75em{\selectlanguage {english}\color {blue}\bfseries \LRnum {Kj.6c}~}{\bfseries \selectlanguage {sanskrit}nivarteta} \getsiglum {emend}\ekdsep </4-x-1>
 <4-x-1>{\selectlanguage {sanskrit}nivartaṃ ca} \getsiglum {E4,V3,J6}</4-x-1>
-<5-x-1>{\selectlanguage {english}\color {blue}\bfseries \LRnum {Kj.7a}~}{\bfseries \selectlanguage {sanskrit}khaṇḍaṃ} \getsiglum {N9,J6}\ekdsep </5-x-1>
-<5-x-1>{\selectlanguage {sanskrit}khaṇḍa} \getsiglum {E4,V3}</5-x-1>
-<5-x-1>\hskip 0.75em{\selectlanguage {english}\color {blue}\bfseries }{\bfseries \selectlanguage {sanskrit}pārṣṇau} \getsiglum {emend}\ekdsep </5-x-1>
-<5-x-1>{\selectlanguage {sanskrit}pārṣṇe} \getsiglum {E4,V3}</5-x-1>
-<5-x-1>\ekdsubsep {\selectlanguage {sanskrit}pārṣṇi} \getsiglum {N9}</5-x-1>
-<5-x-1>\ekdsubsep {\selectlanguage {sanskrit}pārṣṇeḥ} \getsiglum {J6}</5-x-1>
-<5-x-1>\hskip 0.75em{\selectlanguage {english}\color {blue}\bfseries \LRnum {Kj.7d}~}{\bfseries \selectlanguage {sanskrit}māsān} \getsiglum {N9,J6}\ekdsep </5-x-1>
-<5-x-1>{\selectlanguage {sanskrit}māsāt} \getsiglum {E4,V3}</5-x-1>
-<5-x-1>\hskip 0.75em{\selectlanguage {english}\color {blue}\bfseries \LRnum {Kj.8a}~}{\bfseries \selectlanguage {sanskrit}gṛdhrau} \getsiglum {N9,J6}\ekdsep </5-x-1>
+<4-x-1>\hskip 0.75em{\selectlanguage {english}\color {blue}\bfseries \LRnum {Kj.7a}~}{\bfseries \selectlanguage {sanskrit}khaṇḍaṃ} \getsiglum {N9,J6}\ekdsep </4-x-1>
+<4-x-1>{\selectlanguage {sanskrit}khaṇḍa} \getsiglum {E4,V3}</4-x-1>
+<4-x-1>\hskip 0.75em{\selectlanguage {english}\color {blue}\bfseries }{\bfseries \selectlanguage {sanskrit}pārṣṇau} \getsiglum {emend}\ekdsep </4-x-1>
+<4-x-1>{\selectlanguage {sanskrit}pārṣṇe} \getsiglum {E4,V3}</4-x-1>
+<4-x-1>\ekdsubsep {\selectlanguage {sanskrit}pārṣṇi} \getsiglum {N9}</4-x-1>
+<4-x-1>\ekdsubsep {\selectlanguage {sanskrit}pārṣṇeḥ} \getsiglum {J6}</4-x-1>
+<4-x-1>\hskip 0.75em{\selectlanguage {english}\color {blue}\bfseries \LRnum {Kj.7d}~}{\bfseries \selectlanguage {sanskrit}māsān} \getsiglum {N9,J6}\ekdsep </4-x-1>
+<4-x-1>{\selectlanguage {sanskrit}māsāt} \getsiglum {E4,V3}</4-x-1>
+<5-x-1>{\selectlanguage {english}\color {blue}\bfseries \LRnum {Kj.8a}~}{\bfseries \selectlanguage {sanskrit}gṛdhrau} \getsiglum {N9,J6}\ekdsep </5-x-1>
 <5-x-1>{\selectlanguage {sanskrit}gṛdhau} \getsiglum {E4,V3}</5-x-1>
 <5-x-1>\hskip 0.75em{\selectlanguage {english}\color {blue}\bfseries }{\bfseries \selectlanguage {sanskrit}kākolo} \getsiglum {emend}\ekdsep </5-x-1>
 <5-x-1>{\selectlanguage {sanskrit}kākolū} \getsiglum {E4,V3,J6}</5-x-1>
@@ -66,10 +66,11 @@
 <6-x-1>{\selectlanguage {sanskrit}vāpiṃ} \getsiglum {V3}</6-x-1>
 <7-x-1>{\selectlanguage {english}\color {blue}\bfseries \LRnum {Kj.11a}~}{\bfseries \selectlanguage {sanskrit}darśe} \getsiglum {E4,V3,J6pc}\ekdsep </7-x-1>
 <7-x-1>{\selectlanguage {sanskrit}darthe} \getsiglum {J6ac}</7-x-1>
-<7-x-1>\hskip 0.75em{\selectlanguage {english}\color {blue}\bfseries \LRnum {Kj.11b}~}{\bfseries \selectlanguage {sanskrit}vānātmanas} \getsiglum {J6}\ekdsep </7-x-1>
-<7-x-1>{\selectlanguage {sanskrit}cānātmanas} \getsiglum {E4,V3}</7-x-1>
-<7-x-1>\hskip 0.75em{\selectlanguage {english}\color {blue}\bfseries \LRnum {Kj.11c}~}{\bfseries \selectlanguage {sanskrit}ca} \getsiglum {J6}\ekdsep </7-x-1>
+<7-x-1>\hskip 0.75em{\selectlanguage {english}\color {blue}\bfseries \LRnum {Kj.11b}~}{\bfseries \selectlanguage {sanskrit}vā} \getsiglum {J6}\ekdsep </7-x-1>
+<7-x-1>{\selectlanguage {sanskrit}cā} \getsiglum {E4,V3}</7-x-1>
+<7-x-1>\hskip 0.75em{\selectlanguage {english}\color {blue}\bfseries \LRnum {Kj.11c}~}{\bfseries \selectlanguage {sanskrit}vā} \getsiglum {emend}\ekdsep </7-x-1>
 <7-x-1>{\selectlanguage {sanskrit}ti} \getsiglum {E4,V3}</7-x-1>
+<7-x-1>\ekdsubsep {\selectlanguage {sanskrit}ca} \getsiglum {J6}</7-x-1>
 <7-x-1>\hskip 0.75em{\selectlanguage {english}\color {blue}\bfseries \LRnum {Kj.12a}~}{\bfseries \selectlanguage {sanskrit}yasyāsthi} \getsiglum {V3,J6}\ekdsep </7-x-1>
 <7-x-1>{\selectlanguage {sanskrit}yasyāṃsthi} \getsiglum {E4}</7-x-1>
 <7-x-1>\hskip 0.75em{\selectlanguage {english}\color {blue}\bfseries \LRnum {Kj.12d}~}{\bfseries \selectlanguage {sanskrit}jīvitam} \getsiglum {emend}\ekdsep </7-x-1>
@@ -90,10 +91,8 @@
 <9-x-1>{\selectlanguage {sanskrit}yugma} \getsiglum {E4,V3,J6}</9-x-1>
 <9-x-1>\hskip 0.75em{\selectlanguage {english}\color {blue}\bfseries }{\bfseries \selectlanguage {sanskrit}stho} \getsiglum {E4,V3}\ekdsep </9-x-1>
 <9-x-1>{\selectlanguage {sanskrit}dhyo} \getsiglum {J6}</9-x-1>
-<9-x-1>\hskip 0.75em{\selectlanguage {english}\color {blue}\bfseries \LRnum {Kj.16b}~}{\bfseries \selectlanguage {sanskrit}gāyantī ca} \getsiglum {emend}\ekdsep </9-x-1>
-<9-x-1>{\selectlanguage {sanskrit}gāyanti ca} \getsiglum {E4,V3,J6}</9-x-1>
-<9-x-1>\hskip 0.75em{\selectlanguage {english}\color {blue}\bfseries }{\bfseries \selectlanguage {sanskrit}hasanty api} \getsiglum {emend}\ekdsep </9-x-1>
-<9-x-1>{\selectlanguage {sanskrit}hasanti ca} \getsiglum {E4,V3,J6}</9-x-1>
+<9-x-1>\hskip 0.75em{\selectlanguage {english}\color {blue}\bfseries \LRnum {Kj.16b}~}{\bfseries \selectlanguage {sanskrit}gāyantī ca hasanty api} \getsiglum {emend}\ekdsep </9-x-1>
+<9-x-1>{\selectlanguage {sanskrit}gāyanti ca hasanti ca} \getsiglum {E4,V3,J6}</9-x-1>
 <9-x-1>\hskip 0.75em{\selectlanguage {english}\color {blue}\bfseries \LRnum {Kj.16c}~}{\bfseries \selectlanguage {sanskrit}dakṣiṇāśāṃ} \getsiglum {J6}\ekdsep </9-x-1>
 <9-x-1>{\selectlanguage {sanskrit}dakṣaṇāśāṃ} \getsiglum {E4,V3}</9-x-1>
 <9-x-1>\hskip 0.75em{\selectlanguage {english}\color {blue}\bfseries }{\bfseries \selectlanguage {sanskrit}nayen} \getsiglum {E4,J6}\ekdsep </9-x-1>
@@ -128,20 +127,20 @@
 <10-x-1>\hskip 0.75em{\selectlanguage {english}\color {blue}\bfseries \LRnum {Kj.18d}~}{\bfseries \selectlanguage {sanskrit}mriyate} \getsiglum {J6}\ekdsep </10-x-1>
 <10-x-1>{\selectlanguage {sanskrit}mṛyate} \getsiglum {E4}</10-x-1>
 <10-x-1>\ekdsubsep {\selectlanguage {sanskrit}mriyante} \getsiglum {V3}</10-x-1>
-<11-x-1>{\selectlanguage {english}\color {blue}\bfseries \LRnum {Kj.19a}~}{\bfseries \selectlanguage {sanskrit}keśāṅgārāṃs} \getsiglum {N9,J6pc}\ekdsep </11-x-1>
-<11-x-1>{\selectlanguage {sanskrit}°rās} \getsiglum {E4,V3}</11-x-1>
-<11-x-1>\ekdsubsep {\selectlanguage {sanskrit}°rāṃ} \getsiglum {J6ac}</11-x-1>
-<11-x-1>\hskip 0.75em{\selectlanguage {english}\color {blue}\bfseries }{\bfseries \selectlanguage {sanskrit}bhasma} \getsiglum {N9,J6}\ekdsep </11-x-1>
-<11-x-1>{\selectlanguage {sanskrit}bhasmā} \getsiglum {E4,V3}</11-x-1>
-<11-x-1>\hskip 0.75em{\selectlanguage {english}\color {blue}\bfseries \LRnum {Kj.19b}~}{\bfseries \selectlanguage {sanskrit}bhujaṅgān} \getsiglum {N9,J6}\ekdsep </11-x-1>
-<11-x-1>{\selectlanguage {sanskrit}bhujaṅgā} \getsiglum {E4,V3}</11-x-1>
-<11-x-1>\hskip 0.75em{\selectlanguage {english}\color {blue}\bfseries }{\bfseries \selectlanguage {sanskrit}nirjalāṃ} \getsiglum {J6}\ekdsep </11-x-1>
-<11-x-1>{\selectlanguage {sanskrit}nirjjalā} \getsiglum {E4,V3}</11-x-1>
-<11-x-1>\hskip 0.75em{\selectlanguage {english}\color {blue}\bfseries }{\bfseries \selectlanguage {sanskrit}nadīm} \getsiglum {J6}\ekdsep </11-x-1>
-<11-x-1>{\selectlanguage {sanskrit}nadī} \getsiglum {E4,V3}</11-x-1>
-<11-x-1>\hskip 0.75em{\selectlanguage {english}\color {blue}\bfseries \LRnum {Kj.19d}~}{\bfseries \selectlanguage {sanskrit}ekādaśe} \getsiglum {N9,J6}\ekdsep </11-x-1>
-<11-x-1>{\selectlanguage {sanskrit}ekādaśā} \getsiglum {E4,V3}</11-x-1>
-<11-x-1>\hskip 0.75em{\selectlanguage {english}\color {blue}\bfseries \LRnum {Kj.20d}~}{\bfseries \selectlanguage {sanskrit}naraḥ} \getsiglum {emend}\ekdsep </11-x-1>
+<10-x-1>\hskip 0.75em{\selectlanguage {english}\color {blue}\bfseries \LRnum {Kj.19a}~}{\bfseries \selectlanguage {sanskrit}keśāṅgārāṃs} \getsiglum {N9,J6pc}\ekdsep </10-x-1>
+<10-x-1>{\selectlanguage {sanskrit}°rās} \getsiglum {E4,V3}</10-x-1>
+<10-x-1>\ekdsubsep {\selectlanguage {sanskrit}°rāṃ} \getsiglum {J6ac}</10-x-1>
+<10-x-1>\hskip 0.75em{\selectlanguage {english}\color {blue}\bfseries }{\bfseries \selectlanguage {sanskrit}bhasma} \getsiglum {N9,J6}\ekdsep </10-x-1>
+<10-x-1>{\selectlanguage {sanskrit}bhasmā} \getsiglum {E4,V3}</10-x-1>
+<10-x-1>\hskip 0.75em{\selectlanguage {english}\color {blue}\bfseries \LRnum {Kj.19b}~}{\bfseries \selectlanguage {sanskrit}bhujaṅgān} \getsiglum {N9,J6}\ekdsep </10-x-1>
+<10-x-1>{\selectlanguage {sanskrit}bhujaṅgā} \getsiglum {E4,V3}</10-x-1>
+<10-x-1>\hskip 0.75em{\selectlanguage {english}\color {blue}\bfseries }{\bfseries \selectlanguage {sanskrit}nirjalāṃ} \getsiglum {J6}\ekdsep </10-x-1>
+<10-x-1>{\selectlanguage {sanskrit}nirjjalā} \getsiglum {E4,V3}</10-x-1>
+<10-x-1>\hskip 0.75em{\selectlanguage {english}\color {blue}\bfseries }{\bfseries \selectlanguage {sanskrit}nadīm} \getsiglum {J6}\ekdsep </10-x-1>
+<10-x-1>{\selectlanguage {sanskrit}nadī} \getsiglum {E4,V3}</10-x-1>
+<10-x-1>\hskip 0.75em{\selectlanguage {english}\color {blue}\bfseries \LRnum {Kj.19d}~}{\bfseries \selectlanguage {sanskrit}ekādaśe} \getsiglum {N9,J6}\ekdsep </10-x-1>
+<10-x-1>{\selectlanguage {sanskrit}ekādaśā} \getsiglum {E4,V3}</10-x-1>
+<11-x-1>{\selectlanguage {english}\color {blue}\bfseries \LRnum {Kj.20d}~}{\bfseries \selectlanguage {sanskrit}naraḥ} \getsiglum {emend}\ekdsep </11-x-1>
 <11-x-1>{\selectlanguage {sanskrit}nṛṇām} \getsiglum {E4,V3,J6}</11-x-1>
 <12-x-1>{\selectlanguage {english}\color {blue}\bfseries \LRnum {Kj.21b}~}{\bfseries \selectlanguage {sanskrit}krośantī} \getsiglum {J6}\ekdsep </12-x-1>
 <12-x-1>{\selectlanguage {sanskrit}krośanti} \getsiglum {E4,V3}</12-x-1>
@@ -154,18 +153,20 @@
 <12-x-1>\hskip 0.75em{\selectlanguage {english}\color {blue}\bfseries \LRnum {Kj.22d}~}{\bfseries \selectlanguage {sanskrit}sa gatāyur asaṃśayaḥ} \getsiglum {emend}\ekdsep </12-x-1>
 <12-x-1>{\selectlanguage {sanskrit}ca gatāyur asaṃśayaḥ} \getsiglum {E4,V3}</12-x-1>
 <12-x-1>\ekdsubsep {\selectlanguage {sanskrit}gatāyur na ca saṃśayaḥ} \getsiglum {J6}</12-x-1>
-<13-x-1>{\selectlanguage {english}\color {blue}\bfseries \LRnum {Kj.23d}~}{\bfseries \selectlanguage {sanskrit}vīkṣate} \getsiglum {E4,J6pc}\ekdsep </13-x-1>
-<13-x-1>{\selectlanguage {sanskrit}vīkṣyate} \getsiglum {V3,J6ac}</13-x-1>
-<13-x-1>\hskip 0.75em{\selectlanguage {english}\color {blue}\bfseries \LRnum {Kj.24b}~}{\bfseries \selectlanguage {sanskrit}grahagaṇaṃ} \getsiglum {J6}\ekdsep </13-x-1>
+<12-x-1>\hskip 0.75em{\selectlanguage {english}\color {blue}\bfseries \LRnum {Kj.23d}~}{\bfseries \selectlanguage {sanskrit}vīkṣate} \getsiglum {E4,J6pc}\ekdsep </12-x-1>
+<12-x-1>{\selectlanguage {sanskrit}vīkṣyate} \getsiglum {V3,J6ac}</12-x-1>
+<13-x-1>{\selectlanguage {english}\color {blue}\bfseries \LRnum {Kj.24b}~}{\bfseries \selectlanguage {sanskrit}grahagaṇaṃ} \getsiglum {J6}\ekdsep </13-x-1>
 <13-x-1>{\selectlanguage {sanskrit}graharggaṇaṃ} \getsiglum {E4ac}</13-x-1>
 <13-x-1>\ekdsubsep {\selectlanguage {sanskrit}grahaggaṇaṃ} \getsiglum {E4pc,V3}</13-x-1>
 <13-x-1>\hskip 0.75em{\selectlanguage {english}\color {blue}\bfseries \LRnum {Kj.25a}~}{\bfseries \selectlanguage {sanskrit}vakratām} \getsiglum {V3,J6}\ekdsep </13-x-1>
 <13-x-1>{\selectlanguage {sanskrit}vaktratām} \getsiglum {E4}</13-x-1>
 <13-x-1>\hskip 0.75em{\selectlanguage {english}\color {blue}\bfseries \LRnum {Kj.25b}~}{\bfseries \selectlanguage {sanskrit}namanonnatī} \getsiglum {emend}\ekdsep </13-x-1>
 <13-x-1>{\selectlanguage {sanskrit}namanonnatā} \getsiglum {E4,V3,J6}</13-x-1>
-<14-x-1>{\selectlanguage {english}\color {blue}\bfseries \LRnum {Kj.26b}~}{\bfseries \selectlanguage {sanskrit}cāpy asitā} \getsiglum {emend}\ekdsep </14-x-1>
-<14-x-1>{\selectlanguage {sanskrit}cāsya sitā} \getsiglum {E4,V3,J6}</14-x-1>
-<14-x-1>\hskip 0.75em{\selectlanguage {english}\color {blue}\bfseries \LRnum {Kj.27a}~}{\bfseries \selectlanguage {sanskrit}kṛṣṇā} \getsiglum {E4,J6}\ekdsep </14-x-1>
+<13-x-1>\hskip 0.75em{\selectlanguage {english}\color {blue}\bfseries \LRnum {Kj.25c}~}{\bfseries \selectlanguage {sanskrit}sravati} \getsiglum {emend}\ekdsep </13-x-1>
+<13-x-1>{\selectlanguage {sanskrit}śravati} \getsiglum {E4,V3,J6}</13-x-1>
+<13-x-1>\hskip 0.75em{\selectlanguage {english}\color {blue}\bfseries \LRnum {Kj.26b}~}{\bfseries \selectlanguage {sanskrit}vāpy asitā} \getsiglum {emend}\ekdsep </13-x-1>
+<13-x-1>{\selectlanguage {sanskrit}cāsya sitā} \getsiglum {E4,V3,J6}</13-x-1>
+<14-x-1>{\selectlanguage {english}\color {blue}\bfseries \LRnum {Kj.27a}~}{\bfseries \selectlanguage {sanskrit}kṛṣṇā} \getsiglum {E4,J6}\ekdsep </14-x-1>
 <14-x-1>{\selectlanguage {sanskrit}kṛṣṇāṃ} \getsiglum {V3}</14-x-1>
 <14-x-1>\hskip 0.75em{\selectlanguage {english}\color {blue}\bfseries }{\bfseries \selectlanguage {sanskrit}kharā} \getsiglum {emend}\ekdsep </14-x-1>
 <14-x-1>{\selectlanguage {sanskrit}parā} \getsiglum {E4,V3,J6}</14-x-1>
@@ -192,260 +193,262 @@
 <16-x-1>{\selectlanguage {sanskrit}uṣṭrā} \getsiglum {E4}</16-x-1>
 <16-x-1>\hskip 0.75em{\selectlanguage {english}\color {blue}\bfseries \LRnum {Kj.30d}~}{\bfseries \selectlanguage {sanskrit}mṛtyuṃ nareśvara} \getsiglum {emend}\ekdsep </16-x-1>
 <16-x-1>{\selectlanguage {sanskrit}mṛtyur bhaven nṛṇām} \getsiglum {E4,V3,J6}</16-x-1>
-<17-x-1>{\selectlanguage {english}\color {blue}\bfseries \LRnum {Kj.31a}~}{\bfseries \selectlanguage {sanskrit}pidhāya} \getsiglum {E4,V3}\ekdsep </17-x-1>
-<17-x-1>{\selectlanguage {sanskrit}vidhāya} \getsiglum {J6}</17-x-1>
-<17-x-1>\hskip 0.75em{\selectlanguage {english}\color {blue}\bfseries \LRnum {Kj.32a}~}{\bfseries \selectlanguage {sanskrit}patato} \getsiglum {J6}\ekdsep </17-x-1>
+<16-x-1>\hskip 0.75em{\selectlanguage {english}\color {blue}\bfseries \LRnum {Kj.31a}~}{\bfseries \selectlanguage {sanskrit}pidhāya} \getsiglum {E4,V3}\ekdsep </16-x-1>
+<16-x-1>{\selectlanguage {sanskrit}vidhāya} \getsiglum {J6}</16-x-1>
+<17-x-1>{\selectlanguage {english}\color {blue}\bfseries \LRnum {Kj.32a}~}{\bfseries \selectlanguage {sanskrit}patato} \getsiglum {J6}\ekdsep </17-x-1>
 <17-x-1>{\selectlanguage {sanskrit}patito} \getsiglum {E4,V3}</17-x-1>
 <17-x-1>\hskip 0.75em{\selectlanguage {english}\color {blue}\bfseries \LRnum {Kj.32c}~}{\bfseries \selectlanguage {sanskrit}cottiṣṭhati} \getsiglum {J6}\ekdsep </17-x-1>
 <17-x-1>{\selectlanguage {sanskrit}cotiṣṭhati} \getsiglum {E4,V3}</17-x-1>
 <17-x-1>\hskip 0.75em{\selectlanguage {english}\color {blue}\bfseries }{\bfseries \selectlanguage {sanskrit}śvabhrāt} \getsiglum {emend}\ekdsep </17-x-1>
 <17-x-1>{\selectlanguage {sanskrit}svapnāt} \getsiglum {E4,V3,J6}</17-x-1>
-<18-x-1>{\selectlanguage {english}\color {blue}\bfseries \LRnum {Kj.33a}~}{\bfseries \selectlanguage {sanskrit}ūrdhvā} \getsiglum {E4,V3}\ekdsep </18-x-1>
-<18-x-1>{\selectlanguage {sanskrit}ūrdhvaṃ} \getsiglum {J6}</18-x-1>
-<18-x-1>\hskip 0.75em{\selectlanguage {english}\color {blue}\bfseries }{\bfseries \selectlanguage {sanskrit}saṃpratiṣṭhā} \getsiglum {emend}\ekdsep </18-x-1>
-<18-x-1>{\selectlanguage {sanskrit}sampraviṣṭā} \getsiglum {E4,V3,J6}</18-x-1>
-<18-x-1>\hskip 0.75em{\selectlanguage {english}\color {blue}\bfseries \LRnum {Kj.33c}~}{\bfseries \selectlanguage {sanskrit}śiśirā} \getsiglum {emend}\ekdsep </18-x-1>
-<18-x-1>{\selectlanguage {sanskrit}sukhirā} \getsiglum {E4,V3,J6ac}</18-x-1>
-<18-x-1>\ekdsubsep {\selectlanguage {sanskrit}suṣirā} \getsiglum {J6pc}</18-x-1>
-<18-x-1>\hskip 0.75em{\selectlanguage {english}\color {blue}\bfseries }{\bfseries \selectlanguage {sanskrit}nābhiḥ} \getsiglum {J6}\ekdsep </18-x-1>
-<18-x-1>{\selectlanguage {sanskrit}nābhi} \getsiglum {E4,V3}</18-x-1>
-<18-x-1>\hskip 0.75em{\selectlanguage {english}\color {blue}\bfseries \LRnum {Kj.34a}~}{\bfseries \selectlanguage {sanskrit}praviśed} \getsiglum {J6}\ekdsep </18-x-1>
+<17-x-1>\hskip 0.75em{\selectlanguage {english}\color {blue}\bfseries \LRnum {Kj.33a}~}{\bfseries \selectlanguage {sanskrit}ūrdhvā} \getsiglum {E4,V3}\ekdsep </17-x-1>
+<17-x-1>{\selectlanguage {sanskrit}ūrdhvaṃ} \getsiglum {J6}</17-x-1>
+<17-x-1>\hskip 0.75em{\selectlanguage {english}\color {blue}\bfseries }{\bfseries \selectlanguage {sanskrit}saṃpratiṣṭhā} \getsiglum {emend}\ekdsep </17-x-1>
+<17-x-1>{\selectlanguage {sanskrit}sampraviṣṭā} \getsiglum {E4,V3,J6}</17-x-1>
+<17-x-1>\hskip 0.75em{\selectlanguage {english}\color {blue}\bfseries \LRnum {Kj.33c}~}{\bfseries \selectlanguage {sanskrit}śiśirā} \getsiglum {emend}\ekdsep </17-x-1>
+<17-x-1>{\selectlanguage {sanskrit}sukhirā} \getsiglum {E4,V3,J6ac}</17-x-1>
+<17-x-1>\ekdsubsep {\selectlanguage {sanskrit}suṣirā} \getsiglum {J6pc}</17-x-1>
+<17-x-1>\hskip 0.75em{\selectlanguage {english}\color {blue}\bfseries }{\bfseries \selectlanguage {sanskrit}nābhiḥ} \getsiglum {J6}\ekdsep </17-x-1>
+<17-x-1>{\selectlanguage {sanskrit}nābhi} \getsiglum {E4,V3}</17-x-1>
+<18-x-1>{\selectlanguage {english}\color {blue}\bfseries \LRnum {Kj.34a}~}{\bfseries \selectlanguage {sanskrit}praviśed} \getsiglum {J6}\ekdsep </18-x-1>
 <18-x-1>{\selectlanguage {sanskrit}praveśed} \getsiglum {E4,V3}</18-x-1>
-<19-x-1>{\selectlanguage {english}\color {blue}\bfseries \LRnum {Kj.35c}~}{\bfseries \selectlanguage {sanskrit}sa} \getsiglum {E4,V3,J6ac}\ekdsep </19-x-1>
-<19-x-1>{\selectlanguage {sanskrit}taṃ} \getsiglum {J6pc}</19-x-1>
-<19-x-1>\hskip 0.75em{\selectlanguage {english}\color {blue}\bfseries }{\bfseries \selectlanguage {sanskrit}mṛtyuṃ} \getsiglum {N9}\ekdsep </19-x-1>
-<19-x-1>{\selectlanguage {sanskrit}mṛtyu} \getsiglum {E4}</19-x-1>
-<19-x-1>\ekdsubsep {\selectlanguage {sanskrit}mṛtya} \getsiglum {V3}</19-x-1>
-<19-x-1>\ekdsubsep {\selectlanguage {sanskrit}mṛtyuṃḥ} \getsiglum {J6}</19-x-1>
-<19-x-1>\hskip 0.75em{\selectlanguage {english}\color {blue}\bfseries }{\bfseries \selectlanguage {sanskrit}saptarātrānte} \getsiglum {emend}\ekdsep </19-x-1>
-<19-x-1>{\selectlanguage {sanskrit}saptame rātrāṃ} \getsiglum {E4ac,V3}</19-x-1>
-<19-x-1>\ekdsubsep {\selectlanguage {sanskrit}saptamaṃ rātrāṃ} \getsiglum {E4pc}</19-x-1>
-<19-x-1>\ekdsubsep {\selectlanguage {sanskrit}saptame rātryaṃ} \getsiglum {J6ac}</19-x-1>
-<19-x-1>\ekdsubsep {\selectlanguage {sanskrit}saptame rātrau} \getsiglum {J6pc,N9}</19-x-1>
-<19-x-1>\hskip 0.75em{\selectlanguage {english}\color {blue}\bfseries \LRnum {Kj.35d}~}{\bfseries \selectlanguage {sanskrit}pumān} \getsiglum {emend}\ekdsep </19-x-1>
-<19-x-1>{\selectlanguage {sanskrit}teṣu} \getsiglum {E4,V3}</19-x-1>
-<19-x-1>\ekdsubsep {\selectlanguage {sanskrit}sa ca} \getsiglum {J6}</19-x-1>
-<19-x-1>\hskip 0.75em{\selectlanguage {english}\color {blue}\bfseries }{\bfseries \selectlanguage {sanskrit}asaṃśayam} \getsiglum {J6}\ekdsep </19-x-1>
-<19-x-1>{\selectlanguage {sanskrit}asaṃśayaḥ} \getsiglum {E4,V3}</19-x-1>
-<19-x-1>\hskip 0.75em{\selectlanguage {english}\color {blue}\bfseries \LRnum {Kj.36b}~}{\bfseries \selectlanguage {sanskrit}paśyaty athā°} \getsiglum {emend}\ekdsep </19-x-1>
-<19-x-1>{\selectlanguage {sanskrit}paśyet tathā} \getsiglum {E4}</19-x-1>
-<19-x-1>\ekdsubsep {\selectlanguage {sanskrit}paśyan tathā} \getsiglum {V3}</19-x-1>
-<19-x-1>\ekdsubsep {\selectlanguage {sanskrit}paśyan athā} \getsiglum {J6}</19-x-1>
-<20-x-1>{\selectlanguage {english}\color {blue}\bfseries \LRnum {Kj.37a}~}{\bfseries \selectlanguage {sanskrit}viparītatvaṃ} \getsiglum {emend}\ekdsep </20-x-1>
-<20-x-1>{\selectlanguage {sanskrit}viparītaṃ ca} \getsiglum {E4,V3,J6}</20-x-1>
-<20-x-1>\hskip 0.75em{\selectlanguage {english}\color {blue}\bfseries \LRnum {Kj.37b}~}{\bfseries \selectlanguage {sanskrit}viparyayaḥ} \getsiglum {emend}\ekdsep </20-x-1>
-<20-x-1>{\selectlanguage {sanskrit}viparyayam} \getsiglum {E4,V3,J6}</20-x-1>
-<20-x-1>\hskip 0.75em{\selectlanguage {english}\color {blue}\bfseries \LRnum {Kj.37d}~}{\bfseries \selectlanguage {sanskrit}samāsannau} \getsiglum {J6}\ekdsep </20-x-1>
-<20-x-1>{\selectlanguage {sanskrit}samāsanau} \getsiglum {E4,V3}</20-x-1>
-<20-x-1>\hskip 0.75em{\selectlanguage {english}\color {blue}\bfseries \LRnum {Kj.38a}~}{\bfseries \selectlanguage {sanskrit}dharaṃ} \getsiglum {E4,J6}\ekdsep </20-x-1>
-<20-x-1>{\selectlanguage {sanskrit}dharā} \getsiglum {V3}</20-x-1>
-<21-x-1>{\selectlanguage {english}\color {blue}\bfseries \LRnum {Kj.40a}~}{\bfseries \selectlanguage {sanskrit}svātmanaś} \getsiglum {emend}\ekdsep </21-x-1>
-<21-x-1>{\selectlanguage {sanskrit}svātmana} \getsiglum {E4,V3}</21-x-1>
-<21-x-1>\ekdsubsep {\selectlanguage {sanskrit}svātmanaḥ} \getsiglum {N9,J6}</21-x-1>
-<21-x-1>\hskip 0.75em{\selectlanguage {english}\color {blue}\bfseries }{\bfseries \selectlanguage {sanskrit}chāyām} \getsiglum {emend}\ekdsep </21-x-1>
-<21-x-1>{\selectlanguage {sanskrit}sāyāṃ} \getsiglum {E4}</21-x-1>
-<21-x-1>\ekdsubsep {\selectlanguage {sanskrit}chāyā} \getsiglum {N9}</21-x-1>
-<21-x-1>\ekdsubsep {\selectlanguage {sanskrit}kāyam} \getsiglum {V3,J6}</21-x-1>
-<21-x-1>\hskip 0.75em{\selectlanguage {english}\color {blue}\bfseries \LRnum {Kj.40b}~}{\bfseries \selectlanguage {sanskrit}apsu} \getsiglum {emend}\ekdsep </21-x-1>
-<21-x-1>{\selectlanguage {sanskrit}asyaṃ} \getsiglum {N9}</21-x-1>
-<21-x-1>\ekdsubsep {\selectlanguage {sanskrit}āsyaṃ} \getsiglum {E4,V3,J6}</21-x-1>
-<22-x-1>{\selectlanguage {english}\color {blue}\bfseries \LRnum {Kj.42a}~}{\bfseries \selectlanguage {sanskrit}yogināṃ} \getsiglum {J6}\ekdsep </22-x-1>
-<22-x-1>{\selectlanguage {sanskrit}yoginā} \getsiglum {E4,V3}</22-x-1>
-<22-x-1>\hskip 0.75em{\selectlanguage {english}\color {blue}\bfseries }{\bfseries \selectlanguage {sanskrit}viduṣām} \getsiglum {E4,J6}\ekdsep </22-x-1>
-<22-x-1>{\selectlanguage {sanskrit}vidukhām} \getsiglum {V3}</22-x-1>
-<22-x-1>\hskip 0.75em{\selectlanguage {english}\color {blue}\bfseries \LRnum {Kj.42b}~}{\bfseries \selectlanguage {sanskrit}mahātmanām} \getsiglum {J6}\ekdsep </22-x-1>
-<22-x-1>{\selectlanguage {sanskrit}mahātmanam} \getsiglum {E4,V3}</22-x-1>
-<22-x-1>\hskip 0.75em{\selectlanguage {english}\color {blue}\bfseries \LRnum {Kj.42c}~}{\bfseries \selectlanguage {sanskrit}puruṣais} \getsiglum {emend}\ekdsep </22-x-1>
-<22-x-1>{\selectlanguage {sanskrit}puruṣaṃ} \getsiglum {E4,V3,J6}</22-x-1>
-<23-x-1>{\selectlanguage {english}\color {blue}\bfseries \LRnum {Kj.43b}~}{\bfseries \selectlanguage {sanskrit}kvacit} \getsiglum {V3,J6}\ekdsep </23-x-1>
-<23-x-1>{\selectlanguage {sanskrit}dyuvit} \getsiglum {E4}</23-x-1>
-<23-x-1>\hskip 0.75em{\selectlanguage {english}\color {blue}\bfseries \LRnum {Kj.43c}~}{\bfseries \selectlanguage {sanskrit}bhāge} \getsiglum {emend}\ekdsep </23-x-1>
-<23-x-1>{\selectlanguage {sanskrit}bhāvas} \getsiglum {E4,J6}</23-x-1>
-<23-x-1>\ekdsubsep {\selectlanguage {sanskrit}bhavas} \getsiglum {V3}</23-x-1>
-<23-x-1>\hskip 0.75em{\selectlanguage {english}\color {blue}\bfseries \LRnum {Kj.44c}~}{\bfseries \selectlanguage {sanskrit}sa pra°} \getsiglum {E4,V3,J6pc}\ekdsep </23-x-1>
-<23-x-1>{\selectlanguage {sanskrit}sapta} \getsiglum {J6ac}</23-x-1>
-<23-x-1>\hskip 0.75em{\selectlanguage {english}\color {blue}\bfseries \LRnum {Kj.44d}~}{\bfseries \selectlanguage {sanskrit}nirdvandvo} \getsiglum {E4,J6}\ekdsep </23-x-1>
-<23-x-1>{\selectlanguage {sanskrit}nirdvando} \getsiglum {V3}</23-x-1>
-<24-x-1>{\selectlanguage {english}\color {blue}\bfseries \LRnum {Kj.45a}~}{\bfseries \selectlanguage {sanskrit}kurute} \getsiglum {emend}\ekdsep </24-x-1>
-<24-x-1>{\selectlanguage {sanskrit}kurvanti} \getsiglum {E4,V3,J6}</24-x-1>
-<24-x-1>\hskip 0.75em{\selectlanguage {english}\color {blue}\bfseries \LRnum {Kj.45b}~}{\bfseries \selectlanguage {sanskrit}nitya} \getsiglum {E4,V3,J6ac}\ekdsep </24-x-1>
-<24-x-1>{\selectlanguage {sanskrit}tathā} \getsiglum {J6pc}</24-x-1>
-<24-x-1>\hskip 0.75em{\selectlanguage {english}\color {blue}\bfseries }{\bfseries \selectlanguage {sanskrit}naimittikāni} \getsiglum {J6}\ekdsep </24-x-1>
-<24-x-1>{\selectlanguage {sanskrit}naimityakāni} \getsiglum {E4,V3}</24-x-1>
-<24-x-1>\hskip 0.75em{\selectlanguage {english}\color {blue}\bfseries \LRnum {Kj.45d}~}{\bfseries \selectlanguage {sanskrit}cetasā} \getsiglum {emend}\ekdsep </24-x-1>
-<24-x-1>{\selectlanguage {sanskrit}cetasām} \getsiglum {E4,V3,J6}</24-x-1>
-<24-x-1>\hskip 0.75em{\selectlanguage {english}\color {blue}\bfseries \LRnum {Kj.46b}~}{\bfseries \selectlanguage {sanskrit}jitāsuḥ} \getsiglum {J6}\ekdsep </24-x-1>
-<24-x-1>{\selectlanguage {sanskrit}jitāsu} \getsiglum {E4,V3}</24-x-1>
-<24-x-1>\hskip 0.75em{\selectlanguage {english}\color {blue}\bfseries }{\bfseries \selectlanguage {sanskrit}kāmavarjitaḥ} \getsiglum {J6}\ekdsep </24-x-1>
-<24-x-1>{\selectlanguage {sanskrit}kāmavarjitam} \getsiglum {E4,V3}</24-x-1>
-<24-x-1>\hskip 0.75em{\selectlanguage {english}\color {blue}\bfseries \LRnum {Kj.46c}~}{\bfseries \selectlanguage {sanskrit}japec} \getsiglum {E4,J6}\ekdsep </24-x-1>
-<24-x-1>{\selectlanguage {sanskrit}jayec} \getsiglum {V3}</24-x-1>
-<25-x-1>{\selectlanguage {english}\color {blue}\bfseries \LRnum {Kj.47a}~}{\bfseries \selectlanguage {sanskrit}tathaivāhno} \getsiglum {emend}\ekdsep </25-x-1>
-<25-x-1>{\selectlanguage {sanskrit}tathaivāhne} \getsiglum {E4}</25-x-1>
-<25-x-1>\ekdsubsep {\selectlanguage {sanskrit}tathaivahne} \getsiglum {V3}</25-x-1>
-<25-x-1>\ekdsubsep {\selectlanguage {sanskrit}tathaiva hi} \getsiglum {J6}</25-x-1>
-<25-x-1>\hskip 0.75em{\selectlanguage {english}\color {blue}\bfseries \LRnum {Kj.47b}~}{\bfseries \selectlanguage {sanskrit}yogaṃ} \getsiglum {J6}\ekdsep </25-x-1>
-<25-x-1>{\selectlanguage {sanskrit}yoga} \getsiglum {E4,V3}</25-x-1>
-<25-x-1>\hskip 0.75em{\selectlanguage {english}\color {blue}\bfseries \LRnum {Kj.47d}~}{\bfseries \selectlanguage {sanskrit}jananajaṃ} \getsiglum {E4,V3}\ekdsep </25-x-1>
-<25-x-1>{\selectlanguage {sanskrit}ca janajaṃ} \getsiglum {J6}</25-x-1>
-<25-x-1>\hskip 0.75em{\selectlanguage {english}\color {blue}\bfseries \LRnum {Kj.48c}~}{\bfseries \selectlanguage {sanskrit}nirudhya} \getsiglum {J6}\ekdsep </25-x-1>
-<25-x-1>{\selectlanguage {sanskrit}nirodhya} \getsiglum {E4,V3}</25-x-1>
-<25-x-1>\hskip 0.75em{\selectlanguage {english}\color {blue}\bfseries }{\bfseries \selectlanguage {sanskrit}prāṇāpānau ca} \getsiglum {J6}\ekdsep </25-x-1>
-<25-x-1>{\selectlanguage {sanskrit}prāṇapavanau} \getsiglum {E4,V3}</25-x-1>
-<25-x-1>\hskip 0.75em{\selectlanguage {english}\color {blue}\bfseries \LRnum {Kj.48d}~}{\bfseries \selectlanguage {sanskrit}dantair} \getsiglum {E4,J6}\ekdsep </25-x-1>
-<25-x-1>{\selectlanguage {sanskrit}rdantai} \getsiglum {V3}</25-x-1>
-<25-x-1>\hskip 0.75em{\selectlanguage {english}\color {blue}\bfseries }{\bfseries \selectlanguage {sanskrit}dantān} \getsiglum {E4,V3}\ekdsep </25-x-1>
-<25-x-1>{\selectlanguage {sanskrit}dantāṃś ca} \getsiglum {J6}</25-x-1>
-<25-x-1>\hskip 0.75em{\selectlanguage {english}\color {blue}\bfseries }{\bfseries \selectlanguage {sanskrit}asaṃspṛśan} \getsiglum {E4,V3}\ekdsep </25-x-1>
-<25-x-1>{\selectlanguage {sanskrit}na saṃspṛśan} \getsiglum {J6}</25-x-1>
-<26-x-1>{\selectlanguage {english}\color {blue}\bfseries \LRnum {Kj.49b}~}{\bfseries \selectlanguage {sanskrit}nava} \getsiglum {emend}\ekdsep </26-x-1>
-<26-x-1>{\selectlanguage {sanskrit}na ca} \getsiglum {E4,V3,J6}</26-x-1>
-<26-x-1>\hskip 0.75em{\selectlanguage {english}\color {blue}\bfseries \LRnum {Kj.49c}~}{\bfseries \selectlanguage {sanskrit}tu} \getsiglum {E4,V3}\ekdsep </26-x-1>
-<26-x-1>{\selectlanguage {sanskrit}ca} \getsiglum {J6}</26-x-1>
-<26-x-1>\hskip 0.75em{\selectlanguage {english}\color {blue}\bfseries \LRnum {Kj.50a}~}{\bfseries \selectlanguage {sanskrit}śaraṃ so 'pi} \getsiglum {emend}\ekdsep </26-x-1>
-<26-x-1>{\selectlanguage {sanskrit}ra\{\{ṃ\}\} so 'pi} \getsiglum {E4}</26-x-1>
-<26-x-1>\ekdsubsep {\selectlanguage {sanskrit}ramaṇo 'pi} \getsiglum {V3,J6ac}</26-x-1>
-<26-x-1>\ekdsubsep {\selectlanguage {sanskrit}lakṣyayitvā} \getsiglum {J6pc}</26-x-1>
-<26-x-1>\hskip 0.75em{\selectlanguage {english}\color {blue}\bfseries \LRnum {Kj.50d}~}{\bfseries \selectlanguage {sanskrit}kṣipto hṛtkamalasthitaḥ} \getsiglum {emend}\ekdsep </26-x-1>
-<26-x-1>{\selectlanguage {sanskrit}sthi kṣipto hṛtkamalasthite} \getsiglum {E4}</26-x-1>
-<26-x-1>\ekdsubsep {\selectlanguage {sanskrit}saṃkṣipto hṛtkamalake} \getsiglum {V3,J6}</26-x-1>
-<27-x-1>{\selectlanguage {english}\color {blue}\bfseries \LRnum {Kj.51a}~}{\bfseries \selectlanguage {sanskrit}daśama} \getsiglum {N9,J6}\ekdsep </27-x-1>
-<27-x-1>{\selectlanguage {sanskrit}daśaṃma} \getsiglum {V3}</27-x-1>
-<27-x-1>\ekdsubsep {\selectlanguage {sanskrit}daśa\{\{ṃ\}\}maṃ} \getsiglum {E4}</27-x-1>
-<27-x-1>\hskip 0.75em{\selectlanguage {english}\color {blue}\bfseries \LRnum {Kj.51b}~}{\bfseries \selectlanguage {sanskrit}lakṣyaṃ} \getsiglum {J6}\ekdsep </27-x-1>
-<27-x-1>{\selectlanguage {sanskrit}bhakṣyaṃ} \getsiglum {E4,V3}</27-x-1>
-<27-x-1>\hskip 0.75em{\selectlanguage {english}\color {blue}\bfseries \LRnum {Kj.51c}~}{\bfseries \selectlanguage {sanskrit}triṃśattattvasaṃyuktaḥ} \getsiglum {emend}\ekdsep </27-x-1>
-<27-x-1>{\selectlanguage {sanskrit}triṃśatvāsamayutaḥ} \getsiglum {E4,V3}</27-x-1>
-<27-x-1>\ekdsubsep {\selectlanguage {sanskrit}triṃśasamayutaś ca} \getsiglum {J6ac}</27-x-1>
-<27-x-1>\ekdsubsep {\selectlanguage {sanskrit}triṃśadbhiḥ saṃyutaś ca} \getsiglum {J6pc}</27-x-1>
-<27-x-1>\hskip 0.75em{\selectlanguage {english}\color {blue}\bfseries \LRnum {Kj.52c}~}{\bfseries \selectlanguage {sanskrit}yad buddhyā} \getsiglum {emend}\ekdsep </27-x-1>
-<27-x-1>{\selectlanguage {sanskrit}yad buddhir} \getsiglum {E4,V3,J6}</27-x-1>
-<27-x-1>\hskip 0.75em{\selectlanguage {english}\color {blue}\bfseries }{\bfseries \selectlanguage {sanskrit}cākhyātuṃ} \getsiglum {emend}\ekdsep </27-x-1>
-<27-x-1>{\selectlanguage {sanskrit}paśyanti} \getsiglum {E4,V3,J6}</27-x-1>
-<27-x-1>\hskip 0.75em{\selectlanguage {english}\color {blue}\bfseries \LRnum {Kj.52d}~}{\bfseries \selectlanguage {sanskrit}śakyate} \getsiglum {V3,J6}\ekdsep </27-x-1>
-<27-x-1>{\selectlanguage {sanskrit}śakyaṃte} \getsiglum {E4}</27-x-1>
-<27-x-1>\hskip 0.75em{\selectlanguage {english}\color {blue}\bfseries }{\bfseries \selectlanguage {sanskrit}na ca vastu tat} \getsiglum {E4,V3}\ekdsep </27-x-1>
-<27-x-1>{\selectlanguage {sanskrit}na ca vastu taṃ} \getsiglum {J6ac}</27-x-1>
-<27-x-1>\ekdsubsep {\selectlanguage {sanskrit}na ca vastutaḥ} \getsiglum {J6pc}</27-x-1>
-<28-x-1>{\selectlanguage {english}\color {blue}\bfseries \LRnum {Kj.53c}~}{\bfseries \selectlanguage {sanskrit}sā jāyate} \getsiglum {N9}\ekdsep </28-x-1>
-<28-x-1>{\selectlanguage {sanskrit}sā yāyate} \getsiglum {E4}</28-x-1>
-<28-x-1>\ekdsubsep {\selectlanguage {sanskrit}sa jāyate} \getsiglum {V3}</28-x-1>
-<28-x-1>\ekdsubsep {\selectlanguage {sanskrit}saṃjāyate} \getsiglum {J6}</28-x-1>
-<28-x-1>\hskip 0.75em{\selectlanguage {english}\color {blue}\bfseries \LRnum {Kj.53d}~}{\bfseries \selectlanguage {sanskrit}nibodha me} \getsiglum {E4,V3}\ekdsep </28-x-1>
-<28-x-1>{\selectlanguage {sanskrit}nibodhata} \getsiglum {J6}</28-x-1>
-<28-x-1>\hskip 0.75em{\selectlanguage {english}\color {blue}\bfseries \LRnum {Kj.54a}~}{\bfseries \selectlanguage {sanskrit}tyajaty eva} \getsiglum {N9}\ekdsep </28-x-1>
-<28-x-1>{\selectlanguage {sanskrit}tyajatyeca} \getsiglum {E4}</28-x-1>
-<28-x-1>\ekdsubsep {\selectlanguage {sanskrit}tyajate ca} \getsiglum {V3}</28-x-1>
-<28-x-1>\ekdsubsep {\selectlanguage {sanskrit}tyajati ca} \getsiglum {J6}</28-x-1>
-<28-x-1>\hskip 0.75em{\selectlanguage {english}\color {blue}\bfseries \LRnum {Kj.54b}~}{\bfseries \selectlanguage {sanskrit}kālaḥ} \getsiglum {emend}\ekdsep </28-x-1>
-<28-x-1>{\selectlanguage {sanskrit}kulaṃ} \getsiglum {E4,V3}</28-x-1>
-<28-x-1>\ekdsubsep {\selectlanguage {sanskrit}kula} \getsiglum {J6ac}</28-x-1>
-<28-x-1>\ekdsubsep {\selectlanguage {sanskrit}manaḥ} \getsiglum {J6pc}</28-x-1>
-<28-x-1>\hskip 0.75em{\selectlanguage {english}\color {blue}\bfseries }{\bfseries \selectlanguage {sanskrit}kasyāpi} \getsiglum {E4,V3}\ekdsep </28-x-1>
-<28-x-1>{\selectlanguage {sanskrit}tasyāpi} \getsiglum {J6}</28-x-1>
-<28-x-1>\hskip 0.75em{\selectlanguage {english}\color {blue}\bfseries }{\bfseries \selectlanguage {sanskrit}kutra} \getsiglum {N9,J6}\ekdsep </28-x-1>
-<28-x-1>{\selectlanguage {sanskrit}kvatra} \getsiglum {E4,V3}</28-x-1>
-<28-x-1>\hskip 0.75em{\selectlanguage {english}\color {blue}\bfseries \LRnum {Kj.54c}~}{\bfseries \selectlanguage {sanskrit}ataḥ} \getsiglum {J6pc}\ekdsep </28-x-1>
-<28-x-1>{\selectlanguage {sanskrit}antaḥ} \getsiglum {E4,V3,J6ac}</28-x-1>
-<28-x-1>\hskip 0.75em{\selectlanguage {english}\color {blue}\bfseries }{\bfseries \selectlanguage {sanskrit}śarīra} \getsiglum {N9,J6}\ekdsep </28-x-1>
-<28-x-1>{\selectlanguage {sanskrit}śarīraṃ} \getsiglum {E4,V3}</28-x-1>
-<29-x-1>{\selectlanguage {english}\color {blue}\bfseries \LRnum {Kj.55a}~}{\bfseries \selectlanguage {sanskrit}yatnād} \getsiglum {E4,V3}\ekdsep </29-x-1>
-<29-x-1>{\selectlanguage {sanskrit}yatno} \getsiglum {J6}</29-x-1>
-<29-x-1>\hskip 0.75em{\selectlanguage {english}\color {blue}\bfseries \LRnum {Kj.55b}~}{\bfseries \selectlanguage {sanskrit}ariṣṭānāṃ} \getsiglum {J6}\ekdsep </29-x-1>
-<29-x-1>{\selectlanguage {sanskrit}ariṣṭānaṃ} \getsiglum {E4,V3}</29-x-1>
-<29-x-1>\hskip 0.75em{\selectlanguage {english}\color {blue}\bfseries }{\bfseries \selectlanguage {sanskrit}vicāraṇā} \getsiglum {emend}\ekdsep </29-x-1>
-<29-x-1>{\selectlanguage {sanskrit}vicāraṇāt} \getsiglum {E4,V3,J6}</29-x-1>
-<29-x-1>\hskip 0.75em{\selectlanguage {english}\color {blue}\bfseries \LRnum {Kj.55c}~}{\bfseries \selectlanguage {sanskrit}kartavyā} \getsiglum {emend}\ekdsep </29-x-1>
-<29-x-1>{\selectlanguage {sanskrit}kartavyo} \getsiglum {E4,V3,J6}</29-x-1>
-<29-x-1>\hskip 0.75em{\selectlanguage {english}\color {blue}\bfseries \LRnum {Kj.55d}~}{\bfseries \selectlanguage {sanskrit}cchalān na} \getsiglum {E4,V3}\ekdsep </29-x-1>
-<29-x-1>{\selectlanguage {sanskrit}balān na} \getsiglum {J6}</29-x-1>
-<29-x-1>\hskip 0.75em{\selectlanguage {english}\color {blue}\bfseries \LRnum {Kj.56a}~}{\bfseries \selectlanguage {sanskrit}taṃ samyag} \getsiglum {E4,V3}\ekdsep </29-x-1>
-<29-x-1>{\selectlanguage {sanskrit}samyak ca} \getsiglum {J6}</29-x-1>
-<29-x-1>\hskip 0.75em{\selectlanguage {english}\color {blue}\bfseries \LRnum {Kj.56c}~}{\bfseries \selectlanguage {sanskrit}kālo 'sya} \getsiglum {emend}\ekdsep </29-x-1>
-<29-x-1>{\selectlanguage {sanskrit}kālasya} \getsiglum {E4,V3,J6}</29-x-1>
-<29-x-1>\hskip 0.75em{\selectlanguage {english}\color {blue}\bfseries \LRnum {Kj.56d}~}{\bfseries \selectlanguage {sanskrit}'phalaḥ} \getsiglum {J6pc}\ekdsep </29-x-1>
-<29-x-1>{\selectlanguage {sanskrit}'phalaṃ} \getsiglum {E4,V3,J6ac}</29-x-1>
-<30-x-1>{\selectlanguage {english}\color {blue}\bfseries \LRnum {Kj.57c}~}{\bfseries \selectlanguage {sanskrit}daṇḍaṃ} \getsiglum {J6}\ekdsep </30-x-1>
-<30-x-1>{\selectlanguage {sanskrit}daṇḍa} \getsiglum {E4,V3}</30-x-1>
-<30-x-1>\hskip 0.75em{\selectlanguage {english}\color {blue}\bfseries \LRnum {Kj.57d}~}{\bfseries \selectlanguage {sanskrit}daśa} \getsiglum {E4,V3,J6pc}\ekdsep </30-x-1>
-<30-x-1>{\selectlanguage {sanskrit}deśa} \getsiglum {J6ac}</30-x-1>
-<30-x-1>\hskip 0.75em{\selectlanguage {english}\color {blue}\bfseries \LRnum {Kj.58a}~}{\bfseries \selectlanguage {sanskrit}khecarī} \getsiglum {V3,J6}\ekdsep </30-x-1>
-<30-x-1>{\selectlanguage {sanskrit}khecarīṃ} \getsiglum {E4}</30-x-1>
-<30-x-1>\hskip 0.75em{\selectlanguage {english}\color {blue}\bfseries \LRnum {Kj.58c}~}{\bfseries \selectlanguage {sanskrit}apāne mūlabandhaṃ} \getsiglum {emend}\ekdsep </30-x-1>
-<30-x-1>{\selectlanguage {sanskrit}apānaṃ mūlabandhe} \getsiglum {E4,V3,J6}</30-x-1>
-<30-x-1>\hskip 0.75em{\selectlanguage {english}\color {blue}\bfseries \LRnum {Kj.58d}~}{\bfseries \selectlanguage {sanskrit}uḍḍiyāṇaṃ} \getsiglum {E4,V3}\ekdsep </30-x-1>
-<30-x-1>{\selectlanguage {sanskrit}uḍḍiyānaṃ} \getsiglum {J6}</30-x-1>
-<30-x-1>\hskip 0.75em{\selectlanguage {english}\color {blue}\bfseries }{\bfseries \selectlanguage {sanskrit}tathodare} \getsiglum {V3,J6}\ekdsep </30-x-1>
-<30-x-1>{\selectlanguage {sanskrit}tathodaraṃ} \getsiglum {E4}</30-x-1>
-<31-x-1>{\selectlanguage {english}\color {blue}\bfseries \LRnum {Kj.59a}~}{\bfseries \selectlanguage {sanskrit}bhujagīṃ} \getsiglum {emend}\ekdsep </31-x-1>
-<31-x-1>{\selectlanguage {sanskrit}bhujaṃgī} \getsiglum {E4,V3}</31-x-1>
-<31-x-1>\ekdsubsep {\selectlanguage {sanskrit}bhujagī} \getsiglum {J6}</31-x-1>
-<31-x-1>\hskip 0.75em{\selectlanguage {english}\color {blue}\bfseries }{\bfseries \selectlanguage {sanskrit}śaktiṃ} \getsiglum {E4,J6}\ekdsep </31-x-1>
-<31-x-1>{\selectlanguage {sanskrit}śakti} \getsiglum {V3}</31-x-1>
-<31-x-1>\hskip 0.75em{\selectlanguage {english}\color {blue}\bfseries \LRnum {Kj.59b}~}{\bfseries \selectlanguage {sanskrit}sthitām} \getsiglum {N9,J6}\ekdsep </31-x-1>
-<31-x-1>{\selectlanguage {sanskrit}sthitā} \getsiglum {E4,V3}</31-x-1>
-<31-x-1>\hskip 0.75em{\selectlanguage {english}\color {blue}\bfseries \LRnum {Kj.59d}~}{\bfseries \selectlanguage {sanskrit}bhedinīṃ} \getsiglum {E4,J6}\ekdsep </31-x-1>
-<31-x-1>{\selectlanguage {sanskrit}bhedinī} \getsiglum {V3}</31-x-1>
-<31-x-1>\hskip 0.75em{\selectlanguage {english}\color {blue}\bfseries \LRnum {Kj.60a}~}{\bfseries \selectlanguage {sanskrit}jīvaṃ} \getsiglum {emend}\ekdsep </31-x-1>
-<31-x-1>{\selectlanguage {sanskrit}bandhaṃ} \getsiglum {E4,V3,J6}</31-x-1>
-<31-x-1>\hskip 0.75em{\selectlanguage {english}\color {blue}\bfseries }{\bfseries \selectlanguage {sanskrit}hṛdyā} \getsiglum {E4,V3}\ekdsep </31-x-1>
-<31-x-1>{\selectlanguage {sanskrit}buddhyā} \getsiglum {J6}</31-x-1>
-<31-x-1>\hskip 0.75em{\selectlanguage {english}\color {blue}\bfseries \LRnum {Kj.60b}~}{\bfseries \selectlanguage {sanskrit}yāntīṃ} \getsiglum {emend}\ekdsep </31-x-1>
-<31-x-1>{\selectlanguage {sanskrit}yānti} \getsiglum {E4,V3,J6}</31-x-1>
-<31-x-1>\hskip 0.75em{\selectlanguage {english}\color {blue}\bfseries }{\bfseries \selectlanguage {sanskrit}buddhi} \getsiglum {N9}\ekdsep </31-x-1>
-<31-x-1>{\selectlanguage {sanskrit}buddhiṃ} \getsiglum {E4,V3,J6}</31-x-1>
-<31-x-1>\hskip 0.75em{\selectlanguage {english}\color {blue}\bfseries }{\bfseries \selectlanguage {sanskrit}manoyutām} \getsiglum {emend}\ekdsep </31-x-1>
-<31-x-1>{\selectlanguage {sanskrit}manojitam} \getsiglum {E4,V3,J6}</31-x-1>
-<31-x-1>\hskip 0.75em{\selectlanguage {english}\color {blue}\bfseries \LRnum {Kj.60c}~}{\bfseries \selectlanguage {sanskrit}sthe} \getsiglum {emend}\ekdsep </31-x-1>
-<31-x-1>{\selectlanguage {sanskrit}sthāṃ} \getsiglum {E4}</31-x-1>
-<31-x-1>\ekdsubsep {\selectlanguage {sanskrit}sthā} \getsiglum {V3,J6pc}</31-x-1>
-<31-x-1>\ekdsubsep {\selectlanguage {sanskrit}ścā} \getsiglum {J6ac}</31-x-1>
-<31-x-1>\hskip 0.75em{\selectlanguage {english}\color {blue}\bfseries \LRnum {Kj.60d}~}{\bfseries \selectlanguage {sanskrit}śive} \getsiglum {E4pc}\ekdsep </31-x-1>
-<31-x-1>{\selectlanguage {sanskrit}śivo} \getsiglum {E4ac,V3}</31-x-1>
-<31-x-1>\ekdsubsep {\selectlanguage {sanskrit}śivāṃ} \getsiglum {J6}</31-x-1>
-<32-x-1>{\selectlanguage {english}\color {blue}\bfseries \LRnum {Kj.61a}~}{\bfseries \selectlanguage {sanskrit}tataḥ sudhākaro} \getsiglum {emend}\ekdsep </32-x-1>
-<32-x-1>{\selectlanguage {sanskrit}aśrudhārākaro} \getsiglum {E4,V3,J6ac}</32-x-1>
-<32-x-1>\ekdsubsep {\selectlanguage {sanskrit}sudhādhārākaro} \getsiglum {J6pc}</32-x-1>
-<32-x-1>\hskip 0.75em{\selectlanguage {english}\color {blue}\bfseries }{\bfseries \selectlanguage {sanskrit}°dbhūtam} \getsiglum {E4,V3}\ekdsep </32-x-1>
-<32-x-1>{\selectlanguage {sanskrit}dbhūtāṃm} \getsiglum {J6}</32-x-1>
-<32-x-1>\hskip 0.75em{\selectlanguage {english}\color {blue}\bfseries \LRnum {Kj.61b}~}{\bfseries \selectlanguage {sanskrit}amṛtaṃ} \getsiglum {E4,J6}\ekdsep </32-x-1>
-<32-x-1>{\selectlanguage {sanskrit}amṛta} \getsiglum {V3}</32-x-1>
-<32-x-1>\hskip 0.75em{\selectlanguage {english}\color {blue}\bfseries }{\bfseries \selectlanguage {sanskrit}tena} \getsiglum {E4,V3}\ekdsep </32-x-1>
-<32-x-1>{\selectlanguage {sanskrit}yena} \getsiglum {J6}</32-x-1>
-<32-x-1>\hskip 0.75em{\selectlanguage {english}\color {blue}\bfseries }{\bfseries \selectlanguage {sanskrit}mūlataḥ} \getsiglum {emend}\ekdsep </32-x-1>
-<32-x-1>{\selectlanguage {sanskrit}mūlitam} \getsiglum {E4,V3}</32-x-1>
-<32-x-1>\ekdsubsep {\selectlanguage {sanskrit}mūrcchitam} \getsiglum {J6}</32-x-1>
-<32-x-1>\hskip 0.75em{\selectlanguage {english}\color {blue}\bfseries \LRnum {Kj.61c}~}{\bfseries \selectlanguage {sanskrit}siñcantīṃ} \getsiglum {E4,J6}\ekdsep </32-x-1>
-<32-x-1>{\selectlanguage {sanskrit}siṃcaṃtā} \getsiglum {V3}</32-x-1>
-<32-x-1>\hskip 0.75em{\selectlanguage {english}\color {blue}\bfseries \LRnum {Kj.61d}~}{\bfseries \selectlanguage {sanskrit}plāvayantīṃ} \getsiglum {E4,J6}\ekdsep </32-x-1>
-<32-x-1>{\selectlanguage {sanskrit}plāvayaṃtī} \getsiglum {V3}</32-x-1>
-<32-x-2>{\selectlanguage {english}\color {blue}\bfseries \LRnum {Kj.62}~}{\bfseries \selectlanguage {iast}}\ekdsep {\selectlanguage {english}This verse has been omitted in the collated manuscripts but is found in \locsiglum {J15} of the \getsiglum {E4} group, the 10-chapter \emph {Haṭhapradīpikā} (10.26) and all of the reported testimonia.}</32-x-2>
-<33-x-1>{\selectlanguage {english}\color {blue}\bfseries \LRnum {Kj.63a}~}{\bfseries \selectlanguage {sanskrit}'lakṣyam anābhāsam} \getsiglum {emend}\ekdsep </33-x-1>
-<33-x-1>{\selectlanguage {sanskrit}lakṣamanābhyāsam} \getsiglum {E4,V3}</33-x-1>
-<33-x-1>\ekdsubsep {\selectlanguage {sanskrit}lakṣyamano 'bhyāsam} \getsiglum {J6}</33-x-1>
-<33-x-1>\hskip 0.75em{\selectlanguage {english}\color {blue}\bfseries \LRnum {Kj.63b}~}{\bfseries \selectlanguage {sanskrit}varjitam} \getsiglum {E4,V3,J6pc}\ekdsep </33-x-1>
-<33-x-1>{\selectlanguage {sanskrit}varjitaḥ} \getsiglum {J6ac}</33-x-1>
-<33-x-1>\hskip 0.75em{\selectlanguage {english}\color {blue}\bfseries \LRnum {Kj.64b}~}{\bfseries \selectlanguage {sanskrit}sarvaṃ nāpi} \getsiglum {emend}\ekdsep </33-x-1>
-<33-x-1>{\selectlanguage {sanskrit}sarve nāpi} \getsiglum {E4,V3}</33-x-1>
-<33-x-1>\ekdsubsep {\selectlanguage {sanskrit}sarveṇāpi} \getsiglum {J6}</33-x-1>
-<33-x-1>\hskip 0.75em{\selectlanguage {english}\color {blue}\bfseries \LRnum {Kj.64d}~}{\bfseries \selectlanguage {sanskrit}nāpi} \getsiglum {emend}\ekdsep </33-x-1>
-<33-x-1>{\selectlanguage {sanskrit}vāpi} \getsiglum {E4,V3}</33-x-1>
-<33-x-1>\ekdsubsep {\selectlanguage {sanskrit}cāpi} \getsiglum {J6}</33-x-1>
-<33-x-1>\hskip 0.75em{\selectlanguage {english}\color {blue}\bfseries }{\bfseries \selectlanguage {sanskrit}kaścana} \getsiglum {V3,J6}\ekdsep </33-x-1>
-<33-x-1>{\selectlanguage {sanskrit}kaścanaḥ} \getsiglum {E4}</33-x-1>
-<34-x-1>{\selectlanguage {english}\color {blue}\bfseries \LRnum {Kj.65b}~}{\bfseries \selectlanguage {sanskrit}rūpiṇaḥ} \getsiglum {J6}\ekdsep </34-x-1>
-<34-x-1>{\selectlanguage {sanskrit}rūpiṇā} \getsiglum {E4,V3}</34-x-1>
-<34-x-1>\hskip 0.75em{\selectlanguage {english}\color {blue}\bfseries \LRnum {Kj.65c}~}{\bfseries \selectlanguage {sanskrit}yogī} \getsiglum {J6pc}\ekdsep </34-x-1>
-<34-x-1>{\selectlanguage {sanskrit}yogena} \getsiglum {E4}</34-x-1>
-<34-x-1>\ekdsubsep {\selectlanguage {sanskrit}yoga} \getsiglum {V3,J6ac}</34-x-1>
-<34-x-1>\hskip 0.75em{\selectlanguage {english}\color {blue}\bfseries \LRnum {Kj.65d}~}{\bfseries \selectlanguage {sanskrit}prabodhataḥ} \getsiglum {E4,J6}\ekdsep </34-x-1>
-<34-x-1>{\selectlanguage {sanskrit}prabodhata} \getsiglum {V3}</34-x-1>
-<34-x-1>\hskip 0.75em{\selectlanguage {english}\color {blue}\bfseries \LRnum {Kj.66b}~}{\bfseries \selectlanguage {sanskrit}vañcayitvā} \getsiglum {V3,J6}\ekdsep </34-x-1>
-<34-x-1>{\selectlanguage {sanskrit}vaṃcayatvā} \getsiglum {E4}</34-x-1>
-<35-x-1>{\selectlanguage {english}\color {blue}\bfseries \LRnum {Kj.67a}~}{\bfseries \selectlanguage {sanskrit}tribhuvane} \getsiglum {E4,J6}\ekdsep </35-x-1>
-<35-x-1>{\selectlanguage {sanskrit}tribhavane} \getsiglum {V3}</35-x-1>
-<35-x-1>\hskip 0.75em{\selectlanguage {english}\color {blue}\bfseries \LRnum {Kj.67c}~}{\bfseries \selectlanguage {sanskrit}vaicitryaṃ} \getsiglum {N9,J6}\ekdsep </35-x-1>
-<35-x-1>{\selectlanguage {sanskrit}vaicitrīṃ} \getsiglum {E4,V3}</35-x-1>
-<35-x-1>\hskip 0.75em{\selectlanguage {english}\color {blue}\bfseries \LRnum {Kj.68b}~}{\bfseries \selectlanguage {sanskrit}arkakānto} \getsiglum {N9}\ekdsep </35-x-1>
-<35-x-1>{\selectlanguage {sanskrit}arkakaṇṭho} \getsiglum {E4,V3,J6ac}</35-x-1>
-<35-x-1>\ekdsubsep {\selectlanguage {sanskrit}arkakāco} \getsiglum {J6pc}</35-x-1>
+<18-x-1>\hskip 0.75em{\selectlanguage {english}\color {blue}\bfseries \LRnum {Kj.35c}~}{\bfseries \selectlanguage {sanskrit}sa} \getsiglum {E4,V3,J6ac}\ekdsep </18-x-1>
+<18-x-1>{\selectlanguage {sanskrit}taṃ} \getsiglum {J6pc}</18-x-1>
+<18-x-1>\hskip 0.75em{\selectlanguage {english}\color {blue}\bfseries }{\bfseries \selectlanguage {sanskrit}mṛtyuṃ} \getsiglum {N9}\ekdsep </18-x-1>
+<18-x-1>{\selectlanguage {sanskrit}mṛtyu} \getsiglum {E4}</18-x-1>
+<18-x-1>\ekdsubsep {\selectlanguage {sanskrit}mṛtya} \getsiglum {V3}</18-x-1>
+<18-x-1>\ekdsubsep {\selectlanguage {sanskrit}mṛtyuṃḥ} \getsiglum {J6}</18-x-1>
+<18-x-1>\hskip 0.75em{\selectlanguage {english}\color {blue}\bfseries }{\bfseries \selectlanguage {sanskrit}saptarātrānte} \getsiglum {emend}\ekdsep </18-x-1>
+<18-x-1>{\selectlanguage {sanskrit}saptame rātrāṃ} \getsiglum {E4ac,V3}</18-x-1>
+<18-x-1>\ekdsubsep {\selectlanguage {sanskrit}saptamaṃ rātrāṃ} \getsiglum {E4pc}</18-x-1>
+<18-x-1>\ekdsubsep {\selectlanguage {sanskrit}saptame rātryaṃ} \getsiglum {J6ac}</18-x-1>
+<18-x-1>\ekdsubsep {\selectlanguage {sanskrit}saptame rātrau} \getsiglum {J6pc,N9}</18-x-1>
+<18-x-1>\hskip 0.75em{\selectlanguage {english}\color {blue}\bfseries \LRnum {Kj.35d}~}{\bfseries \selectlanguage {sanskrit}pumān} \getsiglum {emend}\ekdsep </18-x-1>
+<18-x-1>{\selectlanguage {sanskrit}teṣu} \getsiglum {E4,V3}</18-x-1>
+<18-x-1>\ekdsubsep {\selectlanguage {sanskrit}sa ca} \getsiglum {J6}</18-x-1>
+<18-x-1>\hskip 0.75em{\selectlanguage {english}\color {blue}\bfseries }{\bfseries \selectlanguage {sanskrit}asaṃśayam} \getsiglum {J6}\ekdsep </18-x-1>
+<18-x-1>{\selectlanguage {sanskrit}asaṃśayaḥ} \getsiglum {E4,V3}</18-x-1>
+<18-x-1>\hskip 0.75em{\selectlanguage {english}\color {blue}\bfseries \LRnum {Kj.36b}~}{\bfseries \selectlanguage {sanskrit}paśyaty athā°} \getsiglum {emend}\ekdsep </18-x-1>
+<18-x-1>{\selectlanguage {sanskrit}paśyet tathā} \getsiglum {E4}</18-x-1>
+<18-x-1>\ekdsubsep {\selectlanguage {sanskrit}paśyan tathā} \getsiglum {V3}</18-x-1>
+<18-x-1>\ekdsubsep {\selectlanguage {sanskrit}paśyan athā} \getsiglum {J6}</18-x-1>
+<19-x-1>{\selectlanguage {english}\color {blue}\bfseries \LRnum {Kj.37a}~}{\bfseries \selectlanguage {sanskrit}viparītatvaṃ} \getsiglum {emend}\ekdsep </19-x-1>
+<19-x-1>{\selectlanguage {sanskrit}viparītaṃ ca} \getsiglum {E4,V3,J6}</19-x-1>
+<19-x-1>\hskip 0.75em{\selectlanguage {english}\color {blue}\bfseries \LRnum {Kj.37b}~}{\bfseries \selectlanguage {sanskrit}viparyayaḥ} \getsiglum {emend}\ekdsep </19-x-1>
+<19-x-1>{\selectlanguage {sanskrit}viparyayam} \getsiglum {E4,V3,J6}</19-x-1>
+<19-x-1>\hskip 0.75em{\selectlanguage {english}\color {blue}\bfseries \LRnum {Kj.37d}~}{\bfseries \selectlanguage {sanskrit}samāsannau} \getsiglum {J6}\ekdsep </19-x-1>
+<19-x-1>{\selectlanguage {sanskrit}samāsanau} \getsiglum {E4,V3}</19-x-1>
+<19-x-1>\hskip 0.75em{\selectlanguage {english}\color {blue}\bfseries \LRnum {Kj.38a}~}{\bfseries \selectlanguage {sanskrit}dharaṃ} \getsiglum {E4,J6}\ekdsep </19-x-1>
+<19-x-1>{\selectlanguage {sanskrit}dharā} \getsiglum {V3}</19-x-1>
+<20-x-1>{\selectlanguage {english}\color {blue}\bfseries \LRnum {Kj.40a}~}{\bfseries \selectlanguage {sanskrit}svātmanaś} \getsiglum {emend}\ekdsep </20-x-1>
+<20-x-1>{\selectlanguage {sanskrit}svātmana} \getsiglum {E4,V3}</20-x-1>
+<20-x-1>\ekdsubsep {\selectlanguage {sanskrit}svātmanaḥ} \getsiglum {N9,J6}</20-x-1>
+<20-x-1>\hskip 0.75em{\selectlanguage {english}\color {blue}\bfseries }{\bfseries \selectlanguage {sanskrit}chāyām} \getsiglum {emend}\ekdsep </20-x-1>
+<20-x-1>{\selectlanguage {sanskrit}sāyāṃ} \getsiglum {E4}</20-x-1>
+<20-x-1>\ekdsubsep {\selectlanguage {sanskrit}chāyā} \getsiglum {N9}</20-x-1>
+<20-x-1>\ekdsubsep {\selectlanguage {sanskrit}kāyam} \getsiglum {V3,J6}</20-x-1>
+<20-x-1>\hskip 0.75em{\selectlanguage {english}\color {blue}\bfseries \LRnum {Kj.40b}~}{\bfseries \selectlanguage {sanskrit}apsu} \getsiglum {emend}\ekdsep </20-x-1>
+<20-x-1>{\selectlanguage {sanskrit}asyaṃ} \getsiglum {N9}</20-x-1>
+<20-x-1>\ekdsubsep {\selectlanguage {sanskrit}āsyaṃ} \getsiglum {E4,V3,J6}</20-x-1>
+<21-x-1>{\selectlanguage {english}\color {blue}\bfseries \LRnum {Kj.42a}~}{\bfseries \selectlanguage {sanskrit}yogināṃ} \getsiglum {J6}\ekdsep </21-x-1>
+<21-x-1>{\selectlanguage {sanskrit}yoginā} \getsiglum {E4,V3}</21-x-1>
+<21-x-1>\hskip 0.75em{\selectlanguage {english}\color {blue}\bfseries }{\bfseries \selectlanguage {sanskrit}viduṣām} \getsiglum {E4,J6}\ekdsep </21-x-1>
+<21-x-1>{\selectlanguage {sanskrit}vidukhām} \getsiglum {V3}</21-x-1>
+<21-x-1>\hskip 0.75em{\selectlanguage {english}\color {blue}\bfseries \LRnum {Kj.42b}~}{\bfseries \selectlanguage {sanskrit}mahātmanām} \getsiglum {J6}\ekdsep </21-x-1>
+<21-x-1>{\selectlanguage {sanskrit}mahātmanam} \getsiglum {E4,V3}</21-x-1>
+<21-x-1>\hskip 0.75em{\selectlanguage {english}\color {blue}\bfseries \LRnum {Kj.42c}~}{\bfseries \selectlanguage {sanskrit}puruṣais} \getsiglum {emend}\ekdsep </21-x-1>
+<21-x-1>{\selectlanguage {sanskrit}puruṣaṃ} \getsiglum {E4,V3,J6}</21-x-1>
+<22-x-1>{\selectlanguage {english}\color {blue}\bfseries \LRnum {Kj.43b}~}{\bfseries \selectlanguage {sanskrit}kvacit} \getsiglum {V3,J6}\ekdsep </22-x-1>
+<22-x-1>{\selectlanguage {sanskrit}dyuvit} \getsiglum {E4}</22-x-1>
+<22-x-1>\hskip 0.75em{\selectlanguage {english}\color {blue}\bfseries \LRnum {Kj.43c}~}{\bfseries \selectlanguage {sanskrit}bhāge} \getsiglum {emend}\ekdsep </22-x-1>
+<22-x-1>{\selectlanguage {sanskrit}bhāvas} \getsiglum {E4,J6}</22-x-1>
+<22-x-1>\ekdsubsep {\selectlanguage {sanskrit}bhavas} \getsiglum {V3}</22-x-1>
+<22-x-1>\hskip 0.75em{\selectlanguage {english}\color {blue}\bfseries \LRnum {Kj.44c}~}{\bfseries \selectlanguage {sanskrit}sa pra°} \getsiglum {E4,V3,J6pc}\ekdsep </22-x-1>
+<22-x-1>{\selectlanguage {sanskrit}sapta} \getsiglum {J6ac}</22-x-1>
+<22-x-1>\hskip 0.75em{\selectlanguage {english}\color {blue}\bfseries \LRnum {Kj.44d}~}{\bfseries \selectlanguage {sanskrit}nirdvandvo} \getsiglum {E4,J6}\ekdsep </22-x-1>
+<22-x-1>{\selectlanguage {sanskrit}nirdvando} \getsiglum {V3}</22-x-1>
+<23-x-1>{\selectlanguage {english}\color {blue}\bfseries \LRnum {Kj.45a}~}{\bfseries \selectlanguage {sanskrit}kurute} \getsiglum {emend}\ekdsep </23-x-1>
+<23-x-1>{\selectlanguage {sanskrit}kurvanti} \getsiglum {E4,V3,J6}</23-x-1>
+<23-x-1>\hskip 0.75em{\selectlanguage {english}\color {blue}\bfseries \LRnum {Kj.45b}~}{\bfseries \selectlanguage {sanskrit}nitya} \getsiglum {E4,V3,J6ac}\ekdsep </23-x-1>
+<23-x-1>{\selectlanguage {sanskrit}tathā} \getsiglum {J6pc}</23-x-1>
+<23-x-1>\hskip 0.75em{\selectlanguage {english}\color {blue}\bfseries }{\bfseries \selectlanguage {sanskrit}naimittikāni} \getsiglum {J6}\ekdsep </23-x-1>
+<23-x-1>{\selectlanguage {sanskrit}naimityakāni} \getsiglum {E4,V3}</23-x-1>
+<23-x-1>\hskip 0.75em{\selectlanguage {english}\color {blue}\bfseries \LRnum {Kj.45d}~}{\bfseries \selectlanguage {sanskrit}cetasā} \getsiglum {emend}\ekdsep </23-x-1>
+<23-x-1>{\selectlanguage {sanskrit}cetasām} \getsiglum {E4,V3,J6}</23-x-1>
+<23-x-1>\hskip 0.75em{\selectlanguage {english}\color {blue}\bfseries \LRnum {Kj.46b}~}{\bfseries \selectlanguage {sanskrit}jitāsuḥ} \getsiglum {J6}\ekdsep </23-x-1>
+<23-x-1>{\selectlanguage {sanskrit}jitāsu} \getsiglum {E4,V3}</23-x-1>
+<23-x-1>\hskip 0.75em{\selectlanguage {english}\color {blue}\bfseries }{\bfseries \selectlanguage {sanskrit}kāmavarjitaḥ} \getsiglum {J6}\ekdsep </23-x-1>
+<23-x-1>{\selectlanguage {sanskrit}kāmavarjitam} \getsiglum {E4,V3}</23-x-1>
+<23-x-1>\hskip 0.75em{\selectlanguage {english}\color {blue}\bfseries \LRnum {Kj.46c}~}{\bfseries \selectlanguage {sanskrit}japec} \getsiglum {E4,J6}\ekdsep </23-x-1>
+<23-x-1>{\selectlanguage {sanskrit}jayec} \getsiglum {V3}</23-x-1>
+<24-x-1>{\selectlanguage {english}\color {blue}\bfseries \LRnum {Kj.47a}~}{\bfseries \selectlanguage {sanskrit}tathaivāhno} \getsiglum {emend}\ekdsep </24-x-1>
+<24-x-1>{\selectlanguage {sanskrit}tathaivāhne} \getsiglum {E4}</24-x-1>
+<24-x-1>\ekdsubsep {\selectlanguage {sanskrit}tathaivahne} \getsiglum {V3}</24-x-1>
+<24-x-1>\ekdsubsep {\selectlanguage {sanskrit}tathaiva hi} \getsiglum {J6}</24-x-1>
+<24-x-1>\hskip 0.75em{\selectlanguage {english}\color {blue}\bfseries \LRnum {Kj.47b}~}{\bfseries \selectlanguage {sanskrit}yogaṃ} \getsiglum {J6}\ekdsep </24-x-1>
+<24-x-1>{\selectlanguage {sanskrit}yoga} \getsiglum {E4,V3}</24-x-1>
+<24-x-1>\hskip 0.75em{\selectlanguage {english}\color {blue}\bfseries \LRnum {Kj.47d}~}{\bfseries \selectlanguage {sanskrit}jananajaṃ} \getsiglum {E4,V3}\ekdsep </24-x-1>
+<24-x-1>{\selectlanguage {sanskrit}ca janajaṃ} \getsiglum {J6}</24-x-1>
+<24-x-1>\hskip 0.75em{\selectlanguage {english}\color {blue}\bfseries \LRnum {Kj.48c}~}{\bfseries \selectlanguage {sanskrit}nirudhya} \getsiglum {J6}\ekdsep </24-x-1>
+<24-x-1>{\selectlanguage {sanskrit}nirodhya} \getsiglum {E4,V3}</24-x-1>
+<24-x-1>\hskip 0.75em{\selectlanguage {english}\color {blue}\bfseries }{\bfseries \selectlanguage {sanskrit}prāṇāpānau ca} \getsiglum {J6}\ekdsep </24-x-1>
+<24-x-1>{\selectlanguage {sanskrit}prāṇapavanau} \getsiglum {E4,V3}</24-x-1>
+<24-x-1>\hskip 0.75em{\selectlanguage {english}\color {blue}\bfseries \LRnum {Kj.48d}~}{\bfseries \selectlanguage {sanskrit}dantair} \getsiglum {E4,J6}\ekdsep </24-x-1>
+<24-x-1>{\selectlanguage {sanskrit}rdantai} \getsiglum {V3}</24-x-1>
+<24-x-1>\hskip 0.75em{\selectlanguage {english}\color {blue}\bfseries }{\bfseries \selectlanguage {sanskrit}dantān} \getsiglum {E4,V3}\ekdsep </24-x-1>
+<24-x-1>{\selectlanguage {sanskrit}dantāṃś ca} \getsiglum {J6}</24-x-1>
+<24-x-1>\hskip 0.75em{\selectlanguage {english}\color {blue}\bfseries }{\bfseries \selectlanguage {sanskrit}asaṃspṛśan} \getsiglum {E4,V3}\ekdsep </24-x-1>
+<24-x-1>{\selectlanguage {sanskrit}na saṃspṛśan} \getsiglum {J6}</24-x-1>
+<25-x-1>{\selectlanguage {english}\color {blue}\bfseries \LRnum {Kj.49b}~}{\bfseries \selectlanguage {sanskrit}nava} \getsiglum {emend}\ekdsep </25-x-1>
+<25-x-1>{\selectlanguage {sanskrit}na ca} \getsiglum {E4,V3,J6}</25-x-1>
+<25-x-1>\hskip 0.75em{\selectlanguage {english}\color {blue}\bfseries \LRnum {Kj.49c}~}{\bfseries \selectlanguage {sanskrit}tu} \getsiglum {E4,V3}\ekdsep </25-x-1>
+<25-x-1>{\selectlanguage {sanskrit}ca} \getsiglum {J6}</25-x-1>
+<25-x-1>\hskip 0.75em{\selectlanguage {english}\color {blue}\bfseries \LRnum {Kj.50a}~}{\bfseries \selectlanguage {sanskrit}śaraṃ so 'pi} \getsiglum {emend}\ekdsep </25-x-1>
+<25-x-1>{\selectlanguage {sanskrit}ra\{\{ṃ\}\} so 'pi} \getsiglum {E4}</25-x-1>
+<25-x-1>\ekdsubsep {\selectlanguage {sanskrit}ramaṇo 'pi} \getsiglum {V3,J6ac}</25-x-1>
+<25-x-1>\ekdsubsep {\selectlanguage {sanskrit}lakṣyayitvā} \getsiglum {J6pc}</25-x-1>
+<25-x-1>\hskip 0.75em{\selectlanguage {english}\color {blue}\bfseries \LRnum {Kj.50d}~}{\bfseries \selectlanguage {sanskrit}kṣipto hṛtkamalasthitaḥ} \getsiglum {emend}\ekdsep </25-x-1>
+<25-x-1>{\selectlanguage {sanskrit}sthi kṣipto hṛtkamalasthite} \getsiglum {E4}</25-x-1>
+<25-x-1>\ekdsubsep {\selectlanguage {sanskrit}saṃkṣipto hṛtkamalake} \getsiglum {V3,J6}</25-x-1>
+<26-x-1>{\selectlanguage {english}\color {blue}\bfseries \LRnum {Kj.51a}~}{\bfseries \selectlanguage {sanskrit}daśama} \getsiglum {N9,J6}\ekdsep </26-x-1>
+<26-x-1>{\selectlanguage {sanskrit}daśaṃma} \getsiglum {V3}</26-x-1>
+<26-x-1>\ekdsubsep {\selectlanguage {sanskrit}daśa\{\{ṃ\}\}maṃ} \getsiglum {E4}</26-x-1>
+<26-x-1>\hskip 0.75em{\selectlanguage {english}\color {blue}\bfseries \LRnum {Kj.51b}~}{\bfseries \selectlanguage {sanskrit}lakṣyaṃ} \getsiglum {J6}\ekdsep </26-x-1>
+<26-x-1>{\selectlanguage {sanskrit}bhakṣyaṃ} \getsiglum {E4,V3}</26-x-1>
+<26-x-1>\hskip 0.75em{\selectlanguage {english}\color {blue}\bfseries \LRnum {Kj.51c}~}{\bfseries \selectlanguage {sanskrit}triṃśattattvasaṃyuktaḥ} \getsiglum {emend}\ekdsep </26-x-1>
+<26-x-1>{\selectlanguage {sanskrit}triṃśatvāsamayutaḥ} \getsiglum {E4,V3}</26-x-1>
+<26-x-1>\ekdsubsep {\selectlanguage {sanskrit}triṃśasamayutaś ca} \getsiglum {J6ac}</26-x-1>
+<26-x-1>\ekdsubsep {\selectlanguage {sanskrit}triṃśadbhiḥ saṃyutaś ca} \getsiglum {J6pc}</26-x-1>
+<26-x-1>\hskip 0.75em{\selectlanguage {english}\color {blue}\bfseries \LRnum {Kj.52c}~}{\bfseries \selectlanguage {sanskrit}yad buddhyā} \getsiglum {emend}\ekdsep </26-x-1>
+<26-x-1>{\selectlanguage {sanskrit}yad buddhir} \getsiglum {E4,V3,J6}</26-x-1>
+<26-x-1>\hskip 0.75em{\selectlanguage {english}\color {blue}\bfseries }{\bfseries \selectlanguage {sanskrit}cākhyātuṃ} \getsiglum {emend}\ekdsep </26-x-1>
+<26-x-1>{\selectlanguage {sanskrit}paśyanti} \getsiglum {E4,V3,J6}</26-x-1>
+<26-x-1>\hskip 0.75em{\selectlanguage {english}\color {blue}\bfseries \LRnum {Kj.52d}~}{\bfseries \selectlanguage {sanskrit}śakyate} \getsiglum {V3,J6}\ekdsep </26-x-1>
+<26-x-1>{\selectlanguage {sanskrit}śakyaṃte} \getsiglum {E4}</26-x-1>
+<26-x-1>\hskip 0.75em{\selectlanguage {english}\color {blue}\bfseries }{\bfseries \selectlanguage {sanskrit}na ca vastu tat} \getsiglum {E4,V3}\ekdsep </26-x-1>
+<26-x-1>{\selectlanguage {sanskrit}na ca vastu taṃ} \getsiglum {J6ac}</26-x-1>
+<26-x-1>\ekdsubsep {\selectlanguage {sanskrit}na ca vastutaḥ} \getsiglum {J6pc}</26-x-1>
+<27-x-1>{\selectlanguage {english}\color {blue}\bfseries \LRnum {Kj.53c}~}{\bfseries \selectlanguage {sanskrit}sā jāyate} \getsiglum {N9}\ekdsep </27-x-1>
+<27-x-1>{\selectlanguage {sanskrit}sā yāyate} \getsiglum {E4}</27-x-1>
+<27-x-1>\ekdsubsep {\selectlanguage {sanskrit}sa jāyate} \getsiglum {V3}</27-x-1>
+<27-x-1>\ekdsubsep {\selectlanguage {sanskrit}saṃjāyate} \getsiglum {J6}</27-x-1>
+<27-x-1>\hskip 0.75em{\selectlanguage {english}\color {blue}\bfseries \LRnum {Kj.53d}~}{\bfseries \selectlanguage {sanskrit}nibodha me} \getsiglum {E4,V3}\ekdsep </27-x-1>
+<27-x-1>{\selectlanguage {sanskrit}nibodhata} \getsiglum {J6}</27-x-1>
+<27-x-1>\hskip 0.75em{\selectlanguage {english}\color {blue}\bfseries \LRnum {Kj.54a}~}{\bfseries \selectlanguage {sanskrit}tyajaty eva} \getsiglum {N9}\ekdsep </27-x-1>
+<27-x-1>{\selectlanguage {sanskrit}tyajatyeca} \getsiglum {E4}</27-x-1>
+<27-x-1>\ekdsubsep {\selectlanguage {sanskrit}tyajate ca} \getsiglum {V3}</27-x-1>
+<27-x-1>\ekdsubsep {\selectlanguage {sanskrit}tyajati ca} \getsiglum {J6}</27-x-1>
+<27-x-1>\hskip 0.75em{\selectlanguage {english}\color {blue}\bfseries \LRnum {Kj.54b}~}{\bfseries \selectlanguage {sanskrit}kālaḥ} \getsiglum {emend}\ekdsep </27-x-1>
+<27-x-1>{\selectlanguage {sanskrit}kulaṃ} \getsiglum {E4,V3}</27-x-1>
+<27-x-1>\ekdsubsep {\selectlanguage {sanskrit}kula} \getsiglum {J6ac}</27-x-1>
+<27-x-1>\ekdsubsep {\selectlanguage {sanskrit}manaḥ} \getsiglum {J6pc}</27-x-1>
+<27-x-1>\hskip 0.75em{\selectlanguage {english}\color {blue}\bfseries }{\bfseries \selectlanguage {sanskrit}kasyāpi} \getsiglum {E4,V3}\ekdsep </27-x-1>
+<27-x-1>{\selectlanguage {sanskrit}tasyāpi} \getsiglum {J6}</27-x-1>
+<27-x-1>\hskip 0.75em{\selectlanguage {english}\color {blue}\bfseries }{\bfseries \selectlanguage {sanskrit}kutra} \getsiglum {N9,J6}\ekdsep </27-x-1>
+<27-x-1>{\selectlanguage {sanskrit}kvatra} \getsiglum {E4,V3}</27-x-1>
+<27-x-1>\hskip 0.75em{\selectlanguage {english}\color {blue}\bfseries \LRnum {Kj.54c}~}{\bfseries \selectlanguage {sanskrit}ataḥ} \getsiglum {J6pc}\ekdsep </27-x-1>
+<27-x-1>{\selectlanguage {sanskrit}antaḥ} \getsiglum {E4,V3,J6ac}</27-x-1>
+<27-x-1>\hskip 0.75em{\selectlanguage {english}\color {blue}\bfseries }{\bfseries \selectlanguage {sanskrit}śarīra} \getsiglum {N9,J6}\ekdsep </27-x-1>
+<27-x-1>{\selectlanguage {sanskrit}śarīraṃ} \getsiglum {E4,V3}</27-x-1>
+<28-x-1>{\selectlanguage {english}\color {blue}\bfseries \LRnum {Kj.55a}~}{\bfseries \selectlanguage {sanskrit}yatnād} \getsiglum {E4,V3}\ekdsep </28-x-1>
+<28-x-1>{\selectlanguage {sanskrit}yatno} \getsiglum {J6}</28-x-1>
+<28-x-1>\hskip 0.75em{\selectlanguage {english}\color {blue}\bfseries \LRnum {Kj.55b}~}{\bfseries \selectlanguage {sanskrit}ariṣṭānāṃ} \getsiglum {J6}\ekdsep </28-x-1>
+<28-x-1>{\selectlanguage {sanskrit}ariṣṭānaṃ} \getsiglum {E4,V3}</28-x-1>
+<28-x-1>\hskip 0.75em{\selectlanguage {english}\color {blue}\bfseries }{\bfseries \selectlanguage {sanskrit}vicāraṇā} \getsiglum {emend}\ekdsep </28-x-1>
+<28-x-1>{\selectlanguage {sanskrit}vicāraṇāt} \getsiglum {E4,V3,J6}</28-x-1>
+<28-x-1>\hskip 0.75em{\selectlanguage {english}\color {blue}\bfseries \LRnum {Kj.55c}~}{\bfseries \selectlanguage {sanskrit}kartavyā} \getsiglum {emend}\ekdsep </28-x-1>
+<28-x-1>{\selectlanguage {sanskrit}kartavyo} \getsiglum {E4,V3,J6}</28-x-1>
+<28-x-1>\hskip 0.75em{\selectlanguage {english}\color {blue}\bfseries \LRnum {Kj.55d}~}{\bfseries \selectlanguage {sanskrit}cchalān na} \getsiglum {E4,V3}\ekdsep </28-x-1>
+<28-x-1>{\selectlanguage {sanskrit}balān na} \getsiglum {J6}</28-x-1>
+<28-x-1>\hskip 0.75em{\selectlanguage {english}\color {blue}\bfseries \LRnum {Kj.56a}~}{\bfseries \selectlanguage {sanskrit}taṃ samyag} \getsiglum {E4,V3}\ekdsep </28-x-1>
+<28-x-1>{\selectlanguage {sanskrit}samyak ca} \getsiglum {J6}</28-x-1>
+<28-x-1>\hskip 0.75em{\selectlanguage {english}\color {blue}\bfseries \LRnum {Kj.56c}~}{\bfseries \selectlanguage {sanskrit}kālo 'sya} \getsiglum {emend}\ekdsep </28-x-1>
+<28-x-1>{\selectlanguage {sanskrit}kālasya} \getsiglum {E4,V3,J6}</28-x-1>
+<28-x-1>\hskip 0.75em{\selectlanguage {english}\color {blue}\bfseries \LRnum {Kj.56d}~}{\bfseries \selectlanguage {sanskrit}'phalaḥ} \getsiglum {J6pc}\ekdsep </28-x-1>
+<28-x-1>{\selectlanguage {sanskrit}'phalaṃ} \getsiglum {E4,V3,J6ac}</28-x-1>
+<29-x-1>{\selectlanguage {english}\color {blue}\bfseries \LRnum {Kj.57c}~}{\bfseries \selectlanguage {sanskrit}daṇḍaṃ} \getsiglum {J6}\ekdsep </29-x-1>
+<29-x-1>{\selectlanguage {sanskrit}daṇḍa} \getsiglum {E4,V3}</29-x-1>
+<29-x-1>\hskip 0.75em{\selectlanguage {english}\color {blue}\bfseries \LRnum {Kj.57d}~}{\bfseries \selectlanguage {sanskrit}daśa} \getsiglum {E4,V3,J6pc}\ekdsep </29-x-1>
+<29-x-1>{\selectlanguage {sanskrit}deśa} \getsiglum {J6ac}</29-x-1>
+<29-x-1>\hskip 0.75em{\selectlanguage {english}\color {blue}\bfseries \LRnum {Kj.58a}~}{\bfseries \selectlanguage {sanskrit}khecarī} \getsiglum {V3,J6}\ekdsep </29-x-1>
+<29-x-1>{\selectlanguage {sanskrit}khecarīṃ} \getsiglum {E4}</29-x-1>
+<29-x-1>\hskip 0.75em{\selectlanguage {english}\color {blue}\bfseries \LRnum {Kj.58c}~}{\bfseries \selectlanguage {sanskrit}apāne mūlabandhaṃ} \getsiglum {emend}\ekdsep </29-x-1>
+<29-x-1>{\selectlanguage {sanskrit}apānaṃ mūlabandhe} \getsiglum {E4,V3,J6}</29-x-1>
+<29-x-1>\hskip 0.75em{\selectlanguage {english}\color {blue}\bfseries \LRnum {Kj.58d}~}{\bfseries \selectlanguage {sanskrit}uḍḍiyāṇaṃ} \getsiglum {E4,V3}\ekdsep </29-x-1>
+<29-x-1>{\selectlanguage {sanskrit}uḍḍiyānaṃ} \getsiglum {J6}</29-x-1>
+<29-x-1>\hskip 0.75em{\selectlanguage {english}\color {blue}\bfseries }{\bfseries \selectlanguage {sanskrit}tathodare} \getsiglum {V3,J6}\ekdsep </29-x-1>
+<29-x-1>{\selectlanguage {sanskrit}tathodaraṃ} \getsiglum {E4}</29-x-1>
+<30-x-1>{\selectlanguage {english}\color {blue}\bfseries \LRnum {Kj.59a}~}{\bfseries \selectlanguage {sanskrit}bhujagīṃ} \getsiglum {emend}\ekdsep </30-x-1>
+<30-x-1>{\selectlanguage {sanskrit}bhujaṃgī} \getsiglum {E4,V3}</30-x-1>
+<30-x-1>\ekdsubsep {\selectlanguage {sanskrit}bhujagī} \getsiglum {J6}</30-x-1>
+<30-x-1>\hskip 0.75em{\selectlanguage {english}\color {blue}\bfseries }{\bfseries \selectlanguage {sanskrit}śaktiṃ} \getsiglum {E4,J6}\ekdsep </30-x-1>
+<30-x-1>{\selectlanguage {sanskrit}śakti} \getsiglum {V3}</30-x-1>
+<30-x-1>\hskip 0.75em{\selectlanguage {english}\color {blue}\bfseries \LRnum {Kj.59b}~}{\bfseries \selectlanguage {sanskrit}sthitām} \getsiglum {N9,J6}\ekdsep </30-x-1>
+<30-x-1>{\selectlanguage {sanskrit}sthitā} \getsiglum {E4,V3}</30-x-1>
+<30-x-1>\hskip 0.75em{\selectlanguage {english}\color {blue}\bfseries \LRnum {Kj.59d}~}{\bfseries \selectlanguage {sanskrit}bhedinīṃ} \getsiglum {E4,J6}\ekdsep </30-x-1>
+<30-x-1>{\selectlanguage {sanskrit}bhedinī} \getsiglum {V3}</30-x-1>
+<30-x-1>\hskip 0.75em{\selectlanguage {english}\color {blue}\bfseries \LRnum {Kj.60a}~}{\bfseries \selectlanguage {sanskrit}jīvaṃ} \getsiglum {emend}\ekdsep </30-x-1>
+<30-x-1>{\selectlanguage {sanskrit}bandhaṃ} \getsiglum {E4,V3,J6}</30-x-1>
+<30-x-1>\hskip 0.75em{\selectlanguage {english}\color {blue}\bfseries }{\bfseries \selectlanguage {sanskrit}hṛdyā} \getsiglum {E4,V3}\ekdsep </30-x-1>
+<30-x-1>{\selectlanguage {sanskrit}buddhyā} \getsiglum {J6}</30-x-1>
+<30-x-1>\hskip 0.75em{\selectlanguage {english}\color {blue}\bfseries \LRnum {Kj.60b}~}{\bfseries \selectlanguage {sanskrit}yāntīṃ} \getsiglum {emend}\ekdsep </30-x-1>
+<30-x-1>{\selectlanguage {sanskrit}yānti} \getsiglum {E4,V3,J6}</30-x-1>
+<30-x-1>\hskip 0.75em{\selectlanguage {english}\color {blue}\bfseries }{\bfseries \selectlanguage {sanskrit}buddhi} \getsiglum {N9}\ekdsep </30-x-1>
+<30-x-1>{\selectlanguage {sanskrit}buddhiṃ} \getsiglum {E4,V3,J6}</30-x-1>
+<30-x-1>\hskip 0.75em{\selectlanguage {english}\color {blue}\bfseries }{\bfseries \selectlanguage {sanskrit}manoyutām} \getsiglum {emend}\ekdsep </30-x-1>
+<30-x-1>{\selectlanguage {sanskrit}manojitam} \getsiglum {E4,V3,J6}</30-x-1>
+<30-x-1>\hskip 0.75em{\selectlanguage {english}\color {blue}\bfseries \LRnum {Kj.60c}~}{\bfseries \selectlanguage {sanskrit}sthe} \getsiglum {emend}\ekdsep </30-x-1>
+<30-x-1>{\selectlanguage {sanskrit}sthāṃ} \getsiglum {E4}</30-x-1>
+<30-x-1>\ekdsubsep {\selectlanguage {sanskrit}sthā} \getsiglum {V3,J6pc}</30-x-1>
+<30-x-1>\ekdsubsep {\selectlanguage {sanskrit}ścā} \getsiglum {J6ac}</30-x-1>
+<30-x-1>\hskip 0.75em{\selectlanguage {english}\color {blue}\bfseries \LRnum {Kj.60d}~}{\bfseries \selectlanguage {sanskrit}śive} \getsiglum {E4pc}\ekdsep </30-x-1>
+<30-x-1>{\selectlanguage {sanskrit}śivo} \getsiglum {E4ac,V3}</30-x-1>
+<30-x-1>\ekdsubsep {\selectlanguage {sanskrit}śivāṃ} \getsiglum {J6}</30-x-1>
+<31-x-1>{\selectlanguage {english}\color {blue}\bfseries \LRnum {Kj.61a}~}{\bfseries \selectlanguage {sanskrit}tataḥ sudhākaro} \getsiglum {emend}\ekdsep </31-x-1>
+<31-x-1>{\selectlanguage {sanskrit}aśrudhārākaro} \getsiglum {E4,V3,J6ac}</31-x-1>
+<31-x-1>\ekdsubsep {\selectlanguage {sanskrit}sudhādhārākaro} \getsiglum {J6pc}</31-x-1>
+<31-x-1>\hskip 0.75em{\selectlanguage {english}\color {blue}\bfseries }{\bfseries \selectlanguage {sanskrit}°dbhūtam} \getsiglum {E4,V3}\ekdsep </31-x-1>
+<31-x-1>{\selectlanguage {sanskrit}dbhūtāṃm} \getsiglum {J6}</31-x-1>
+<31-x-1>\hskip 0.75em{\selectlanguage {english}\color {blue}\bfseries \LRnum {Kj.61b}~}{\bfseries \selectlanguage {sanskrit}amṛtaṃ} \getsiglum {E4,J6}\ekdsep </31-x-1>
+<31-x-1>{\selectlanguage {sanskrit}amṛta} \getsiglum {V3}</31-x-1>
+<31-x-1>\hskip 0.75em{\selectlanguage {english}\color {blue}\bfseries }{\bfseries \selectlanguage {sanskrit}tena} \getsiglum {E4,V3}\ekdsep </31-x-1>
+<31-x-1>{\selectlanguage {sanskrit}yena} \getsiglum {J6}</31-x-1>
+<31-x-1>\hskip 0.75em{\selectlanguage {english}\color {blue}\bfseries }{\bfseries \selectlanguage {sanskrit}mūlataḥ} \getsiglum {emend}\ekdsep </31-x-1>
+<31-x-1>{\selectlanguage {sanskrit}mūlitam} \getsiglum {E4,V3}</31-x-1>
+<31-x-1>\ekdsubsep {\selectlanguage {sanskrit}mūrcchitam} \getsiglum {J6}</31-x-1>
+<31-x-1>\hskip 0.75em{\selectlanguage {english}\color {blue}\bfseries \LRnum {Kj.61c}~}{\bfseries \selectlanguage {sanskrit}siñcantīṃ} \getsiglum {E4,J6}\ekdsep </31-x-1>
+<31-x-1>{\selectlanguage {sanskrit}siṃcaṃtā} \getsiglum {V3}</31-x-1>
+<31-x-1>\hskip 0.75em{\selectlanguage {english}\color {blue}\bfseries \LRnum {Kj.61d}~}{\bfseries \selectlanguage {sanskrit}plāvayantīṃ} \getsiglum {E4,J6}\ekdsep </31-x-1>
+<31-x-1>{\selectlanguage {sanskrit}plāvayaṃtī} \getsiglum {V3}</31-x-1>
+<31-x-1>\hskip 0.75em{\selectlanguage {english}\color {blue}\bfseries \LRnum {Kj.62}~}</31-x-1>
+<31-x-1>{\selectlanguage {sanskrit}\om } \getsiglum {E4,V3,J6}</31-x-1>
+<31-x-2>{\selectlanguage {english}\color {blue}\bfseries \LRnum {Kj.62}~}{\bfseries \selectlanguage {iast}}\ekdsep {\selectlanguage {english}This verse has been omitted in the collated manuscripts but is found in \locsiglum {J15} of the \getsiglum {E4} group, the 10-chapter \emph {Haṭhapradīpikā} (10.26) and all of the reported testimonia.}</31-x-2>
+<32-x-1>{\selectlanguage {english}\color {blue}\bfseries \LRnum {Kj.63a}~}{\bfseries \selectlanguage {sanskrit}'lakṣyam anābhāsam} \getsiglum {emend}\ekdsep </32-x-1>
+<32-x-1>{\selectlanguage {sanskrit}lakṣamanābhyāsam} \getsiglum {E4,V3}</32-x-1>
+<32-x-1>\ekdsubsep {\selectlanguage {sanskrit}lakṣyamano 'bhyāsam} \getsiglum {J6}</32-x-1>
+<32-x-1>\hskip 0.75em{\selectlanguage {english}\color {blue}\bfseries \LRnum {Kj.63b}~}{\bfseries \selectlanguage {sanskrit}varjitam} \getsiglum {E4,V3,J6pc}\ekdsep </32-x-1>
+<32-x-1>{\selectlanguage {sanskrit}varjitaḥ} \getsiglum {J6ac}</32-x-1>
+<32-x-1>\hskip 0.75em{\selectlanguage {english}\color {blue}\bfseries \LRnum {Kj.64b}~}{\bfseries \selectlanguage {sanskrit}sarvaṃ nāpi} \getsiglum {emend}\ekdsep </32-x-1>
+<32-x-1>{\selectlanguage {sanskrit}sarve nāpi} \getsiglum {E4,V3}</32-x-1>
+<32-x-1>\ekdsubsep {\selectlanguage {sanskrit}sarveṇāpi} \getsiglum {J6}</32-x-1>
+<32-x-1>\hskip 0.75em{\selectlanguage {english}\color {blue}\bfseries \LRnum {Kj.64d}~}{\bfseries \selectlanguage {sanskrit}nāpi} \getsiglum {emend}\ekdsep </32-x-1>
+<32-x-1>{\selectlanguage {sanskrit}vāpi} \getsiglum {E4,V3}</32-x-1>
+<32-x-1>\ekdsubsep {\selectlanguage {sanskrit}cāpi} \getsiglum {J6}</32-x-1>
+<32-x-1>\hskip 0.75em{\selectlanguage {english}\color {blue}\bfseries }{\bfseries \selectlanguage {sanskrit}kaścana} \getsiglum {V3,J6}\ekdsep </32-x-1>
+<32-x-1>{\selectlanguage {sanskrit}kaścanaḥ} \getsiglum {E4}</32-x-1>
+<33-x-1>{\selectlanguage {english}\color {blue}\bfseries \LRnum {Kj.65b}~}{\bfseries \selectlanguage {sanskrit}rūpiṇaḥ} \getsiglum {J6}\ekdsep </33-x-1>
+<33-x-1>{\selectlanguage {sanskrit}rūpiṇā} \getsiglum {E4,V3}</33-x-1>
+<33-x-1>\hskip 0.75em{\selectlanguage {english}\color {blue}\bfseries \LRnum {Kj.65c}~}{\bfseries \selectlanguage {sanskrit}yogī} \getsiglum {J6pc}\ekdsep </33-x-1>
+<33-x-1>{\selectlanguage {sanskrit}yogena} \getsiglum {E4}</33-x-1>
+<33-x-1>\ekdsubsep {\selectlanguage {sanskrit}yoga} \getsiglum {V3,J6ac}</33-x-1>
+<33-x-1>\hskip 0.75em{\selectlanguage {english}\color {blue}\bfseries \LRnum {Kj.65d}~}{\bfseries \selectlanguage {sanskrit}prabodhataḥ} \getsiglum {E4,J6}\ekdsep </33-x-1>
+<33-x-1>{\selectlanguage {sanskrit}prabodhata} \getsiglum {V3}</33-x-1>
+<33-x-1>\hskip 0.75em{\selectlanguage {english}\color {blue}\bfseries \LRnum {Kj.66b}~}{\bfseries \selectlanguage {sanskrit}vañcayitvā} \getsiglum {V3,J6}\ekdsep </33-x-1>
+<33-x-1>{\selectlanguage {sanskrit}vaṃcayatvā} \getsiglum {E4}</33-x-1>
+<34-x-1>{\selectlanguage {english}\color {blue}\bfseries \LRnum {Kj.67a}~}{\bfseries \selectlanguage {sanskrit}tribhuvane} \getsiglum {E4,J6}\ekdsep </34-x-1>
+<34-x-1>{\selectlanguage {sanskrit}tribhavane} \getsiglum {V3}</34-x-1>
+<34-x-1>\hskip 0.75em{\selectlanguage {english}\color {blue}\bfseries \LRnum {Kj.67c}~}{\bfseries \selectlanguage {sanskrit}vaicitryaṃ} \getsiglum {N9,J6}\ekdsep </34-x-1>
+<34-x-1>{\selectlanguage {sanskrit}vaicitrīṃ} \getsiglum {E4,V3}</34-x-1>
+<34-x-1>\hskip 0.75em{\selectlanguage {english}\color {blue}\bfseries \LRnum {Kj.68b}~}{\bfseries \selectlanguage {sanskrit}arkakānto} \getsiglum {N9}\ekdsep </34-x-1>
+<34-x-1>{\selectlanguage {sanskrit}arkakaṇṭho} \getsiglum {E4,V3,J6ac}</34-x-1>
+<34-x-1>\ekdsubsep {\selectlanguage {sanskrit}arkakāco} \getsiglum {J6pc}</34-x-1>

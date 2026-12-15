@@ -184,7 +184,7 @@
 	    <xsl:variable name="jyotsna" select="document($jyotsna)//note[@type='jyotsna' and contains(@target, $correspkey)]"/>
 	    <xsl:if test="$jyotsna">
 	      <details class="jyotsna-d">
-		<summary>Jyotsna Commentary on <xsl:call-template name="id-to-number"/></summary>
+		<summary>Jyotsnā on <xsl:call-template name="id-to-number"/></summary>
 		<div class="jyotsna">
 		  <div class="jyotsnadev">
 		    <xsl:apply-templates select="$jyotsna"> 
@@ -320,7 +320,7 @@
       <xsl:variable name="jyotsna" select="document($jyotsna)//note[@type='jyotsna' and contains(@target, $correspkey)]"/>
       <xsl:if test="$jyotsna">
 	<details class="jyotsna-d">
-	  <summary>Jyotsna Commentary</summary>
+	  <summary>Jyotsnā</summary>
 	  <div class="jyotsna">
 	    <div class="jyotsnadev">
 	      <xsl:apply-templates select="$jyotsna"> 
@@ -917,7 +917,7 @@
   </xsl:template>
   
   <!-- footnotes -->
-  <xsl:template match="note[@place='bottom' or @type='myfn']">
+  <xsl:template match="note[@place='bottom' or @type='myfn' or @type='anmkg']">
     <xsl:element name="span">
       <xsl:attribute name="class">fn</xsl:attribute>
       <xsl:attribute name="title">
