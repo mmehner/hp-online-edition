@@ -603,7 +603,7 @@ E4,V3,J6
 </teiHeader>
 <text>
 <body>
-<head><s xml:lang="en">B.3  <hi>Kālajñāna</hi>, <hi>videhamukti</hi>, and <hi>kālavañcana</hi> (in chapter 4)*</s></head>    <div type="avataranika" xml:id="Kj01a"> atha kālajñānam/ </div> 
+<head>Large <s xml:lang="en"><hi>Kālajñāna</hi>, <hi>videhamukti</hi>, and <hi>kālavañcana</hi>*(in chapter 4)</s></head>    <div type="avataranika" xml:id="Kj01a"> atha kālajñānam/ </div> 
 <lg xml:id="Kj01">
  <l> <s type="pada">ariṣṭāni viśiṣṭāni</s> <s type="pada">tāni vakṣyāmi tvaṃ śṛṇu/</s></l>
 <l> <s type="pada">yeṣā<app><lem wit="#J6"><seg type="ltn-ignore">m </seg>ālokanā<seg type="deva-ignore">n</seg></lem><rdg wit="#E4">alokanān</rdg><rdg wit="#V3">ālokyanāt</rdg></app>n mṛtyuṃ</s> <s type="pada">nijaṃ jānāti yogavit//</s></l> 
@@ -656,8 +656,8 @@ E4,V3,J6
 </lg>
  
 <lg xml:id="Kj11">
- <l> <s type="pada">ghṛte taile tathā<app><lem wit="#E4 #V3 #J6pc">darśe</lem><rdg wit="#J6ac">darthe</rdg></app></s> <s type="pada">toye <app><lem wit="#J6">vā</lem><rdg wit="#E4 #V3">cā</rdg></app> nātmanas tanum/</s></l>
-<l> <s type="pada">yaḥ paśyed aśiraskāṃ <app><lem resp="ego">vā</lem><rdg wit="#E4 #V3">ti</rdg><rdg wit="#J6">ca</rdg></app></s> <s type="pada">māsād ūrdhvaṃ na jīvati//</s></l> 
+ <l> <s type="pada">ghṛte taile tathā<app><lem wit="#E4 #V3 #J6pc">darśe</lem><rdg wit="#J6ac">darthe</rdg></app></s> <s type="pada">toye <app><lem wit="#J6">vānātmana<seg type="deva-ignore">s</seg></lem><rdg wit="#E4 #V3">cānātmanas</rdg></app>s tanum/</s></l>
+<l> <s type="pada">yaḥ paśyed aśiraskāṃ <app><lem wit="#J6">ca</lem><rdg wit="#E4 #V3">ti</rdg></app></s> <s type="pada">māsād ūrdhvaṃ na jīvati//</s></l> 
 </lg>
  
 <lg xml:id="Kj12">
@@ -681,7 +681,7 @@ E4,V3,J6
 </lg>
  
 <lg xml:id="Kj16">
- <l> <s type="pada">raktakṛṣṇāmbaradharā</s> <s type="pada"><app><lem resp="ego">gāyantī ca hasanty api</lem><rdg wit="#E4 #V3 #J6">gāyanti ca hasanti ca</rdg></app>/</s></l>
+ <l> <s type="pada">raktakṛṣṇāmbaradharā</s> <s type="pada"><app><lem resp="ego">gāyantī ca</lem><rdg wit="#E4 #V3 #J6">gāyanti ca</rdg></app> <app><lem resp="ego">hasanty api</lem><rdg wit="#E4 #V3 #J6">hasanti ca</rdg></app>/</s></l>
 <l> <s type="pada"><app><lem wit="#J6">dakṣiṇāśāṃ</lem><rdg wit="#E4 #V3">dakṣaṇāśāṃ</rdg></app> <app><lem wit="#E4 #J6">naye<seg type="deva-ignore">n</seg></lem><rdg wit="#V3">mayen</rdg></app>n nārī</s> <s type="pada">svapne <app><lem wit="#E4">so’pi na jīvati</lem><rdg wit="#V3 #J6"><gap reason="om."/></rdg></app>//</s></l> 
 </lg>
  
@@ -727,11 +727,11 @@ E4,V3,J6
  
 <lg xml:id="Kj25">
  <l> <s type="pada">nāsikā <app><lem wit="#V3 #J6">vakratā<seg type="deva-ignore">m</seg></lem><rdg wit="#E4">vaktratām</rdg></app>m eti</s> <s type="pada">karṇayo<app><lem resp="ego"><seg type="ltn-ignore">r </seg>namanonnatī</lem><rdg wit="#E4 #V3 #J6">namanonnatā</rdg></app>/</s></l>
-<l> <s type="pada">netraṃ ca vāmaṃ <app><lem resp="ego">sravati</lem><rdg wit="#E4 #V3 #J6">śravati</rdg></app></s> <s type="pada">yasya tasyāyur udgatam//</s></l> 
+<l> <s type="pada">netraṃ ca vāmaṃ śravati</s> <s type="pada">yasya tasyāyur udgatam//</s></l> 
 </lg>
  
 <lg xml:id="Kj26">
- <l> <s type="pada">āraktatām eti mukhaṃ</s> <s type="pada">jihvā <app><lem resp="ego">vāpy asitā</lem><rdg wit="#E4 #V3 #J6">cāsya sitā</rdg></app> yadā/</s></l>
+ <l> <s type="pada">āraktatām eti mukhaṃ</s> <s type="pada">jihvā <app><lem resp="ego">cāpy asitā</lem><rdg wit="#E4 #V3 #J6">cāsya sitā</rdg></app> yadā/</s></l>
 <l> <s type="pada">tadā prājño vijānīyā</s><s type="pada">n mṛtyum ātmānam āgatam//</s></l> 
 </lg>
  
@@ -764,7 +764,7 @@ E4,V3,J6
  <l> <s type="pada"><app><lem wit="#J6">patato</lem><rdg wit="#E4 #V3">patito</rdg></app> yasya vai garte</s> <s type="pada">svapne dvāraṃ pidhīyate/</s></l>
 <l> <s type="pada">na <app><lem wit="#J6">cottiṣṭhati</lem><rdg wit="#E4 #V3">cotiṣṭhati</rdg></app> yaḥ <app><lem resp="ego">śvabhrā<seg type="deva-ignore">t</seg></lem><rdg wit="#E4 #V3 #J6">svapnāt</rdg></app></s><s type="pada">t tad antaṃ tasya jīvitam//</s></l> 
 </lg>
-  
+ 
 <lg xml:id="Kj33">
  <l> <s type="pada"><app><lem wit="#E4 #V3">ūrdhvā</lem><rdg wit="#J6">ūrdhvaṃ</rdg></app> ca dṛṣṭir na ca <app><lem resp="ego">saṃpratiṣṭhā</lem><rdg wit="#E4 #V3 #J6">sampraviṣṭā</rdg></app></s></l>
 <l> <s type="pada">raktā punaḥ saṃparivartamānā/</s></l>
@@ -913,7 +913,7 @@ E4,V3,J6
 </lg>
  
 <lg xml:id="Kj62">
- <l><app><lem/><rdg wit="#E4 #V3 #J6"><gap reason="om."/></rdg></app><s type="pada">tayā sārdhaṃ tato yogī</s> <s type="pada">śivenaikātmatāṃ vrajet/</s></l>
+ <l> <s type="pada">tayā sārdhaṃ tato yogī</s> <s type="pada">śivenaikātmatāṃ vrajet/</s></l>
 <l> <s type="pada">parānandamayo bhūtvā</s> <s type="pada">cidvṛttim api saṃtyajet//</s><note type="myfn">This verse has been omitted in the collated manuscripts but is found in J15 of the <ref target="#E4"/> group, the 10-chapter <hi>Haṭhapradīpikā</hi> (10.26) and all of the reported testimonia.</note>
 </l> 
 </lg>

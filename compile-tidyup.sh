@@ -75,8 +75,6 @@ xslcmdproc(){
 
     #postprocess straddle consonants in 4line meteres
     sed -i '/<p class="hpvers">.*-\s*<\/p>/{N}; x; s_-\(\s*</p>\s*<p class="hpvers">\s*\(<mark>\)\?\s*\)\([kgṅcjñṭḍṇtdnpbmyrlv]\) _\3\1_g' html/hp-online.html
-    #postprocess nāgarī consonants across pādas 
-    sed -i "s_् _्_g" html/hp-online.html
 }
 
 compile(){
@@ -128,7 +126,6 @@ xmlizejyotsna(){
     sed -e 's_\\ \+__g' \
 	-e 's_\\-__g' \
 	-e 's_\\blank__g' \
-	-e 's_\\[a-z]*{[^{}]*}__g' \
 	-e 's_\\[a-z]*{[^{}]*}__g' \
 	-e 's_{[^{}]\+}__g' \
 	-e "s_'_’_g" \

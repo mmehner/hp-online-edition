@@ -72,7 +72,5 @@ sed -n '/<!--content-->/,$ {p}' html/meta.html >> html/hp-online-pub.html
 
 #postprocess straddle consonants in 4line meteres
 sed -i '/<p class="vers-line">.*-\s*<\/p>/{N}; x; s_-\(\s*</p>\s*<p class="vers-line">\s*\(<mark>\)\?\s*\)\([kgṅcjñṭḍṇtdnpbmyrlv]\) _\3\1_g' html/hp-online-pub.html
-#postprocess nāgarī consonants across pādas 
-sed -i "s_् _्_g" html/hp-online-pub.html
 
 exit

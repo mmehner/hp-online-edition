@@ -914,7 +914,7 @@
   </xsl:template>
   
   <!-- footnotes -->
-  <xsl:template match="note[@place='bottom' or @type='myfn' or @type='anmkg']">
+  <xsl:template match="note[@place='bottom' or @type='myfn']">
     <xsl:element name="span">
       <xsl:attribute name="class">fn</xsl:attribute>
       <xsl:attribute name="title">

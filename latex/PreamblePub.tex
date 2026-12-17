@@ -2,7 +2,6 @@
 \usepackage[papersize={17cm,24cm},
 	centering, textwidth=12.5cm, textheight=17.9cm,
 	asymmetric]{geometry} % so that the orgvnr always appear on the right side
-% textheight=19.2cm, includehead, top=2.5cm, hcentering,
 %\linespread{1.1}
 \sloppy
 
@@ -10,12 +9,11 @@
 \usepackage{enumitem}
 \usepackage{extramarks}
 
-\usepackage{xr}
-	\externaldocument{HP-PRINT}
-
 \usepackage[medium]{titlesec}
     \titleformat*{\section}{\centering\huge\bfseries}
-    \titleformat*{\subsection}{\large\bfseries}
+    \titleformat*{\subsection}{\centering\large\bfseries}
+
+\newcommand{\HP}{\textit{Haṭha\-pra\-dī\-pikā}\xspace}
 
 \usepackage{fancyhdr}
 	\renewcommand{\headrulewidth}{0pt}
@@ -62,10 +60,8 @@
 	\makeFNbottom
 %\footnoterulefalse
 \setlength{\footnotesep}{1em}
-
+%\dimen\footins=??
 %\renewcommand{\footnotesize}{\small}  % Wirkt auf App und Fn beides.
-%\setlength{\skip\footins}{10pt plus 4pt minus 2pt}% default
-
 
 \usepackage[sanskrit,english]{babel}
 \usepackage{babel-iast}
@@ -112,8 +108,8 @@
 	rule=\rule{0.15\columnwidth}{0.4pt}
 	]
 
-\newcommand{\mydelim}{\xspace\textbullet\ \ }
-\newcommand{\mylem}[1]{\texteng{\textcolor{blue}{#1}}}
+\newcommand{\mydelim}{\xspace\textcolor{violet}{\textbullet}\ \ }
+\newcommand{\mylem}[1]{\texteng{\textcolor{violet}{#1}}}
 \setlength{\vrightskip}{-15pt}
 \setlength{\vgap}{-3em} % default 1.5em
 \verselinenumfont{\footnotesize\selectlanguage{english}\normalfont}
@@ -291,7 +287,7 @@
 \def\illeg{\texteng{\emph{illeg.\@}}} 
 \def\lost{\texteng{\emph{lost}}} 
 \def\lacuna{\texteng{\emph{lac.\@}}}
-\def\unm{\texteng{\emph{unm.\@}}}
+\def\unm{\texteng{\emph{unm.\ }}}
 \def\ante{\texteng{\normalfont\textapp{ante\ }}}
 \def\add{\texteng{\normalfont\emph{add.\@}}}
 \def\post{\texteng{\normalfont\textapp{post\ }}}
@@ -410,7 +406,7 @@
 %\TeXtoTEIPat{\labelvnum}{}
 %\TeXtoTEIPat{\commvnum}{}
 
-\newcommand{\myvspace}{\vspace{-2pt plus 3pt minus 2pt}}
+\newcommand{\myvspace}{\vspace{-2pt plus 3pt minus 3pt}}
 \newcommand{\commlabel}{\hfill\texteng{\raisebox{0pt}{\textbf{[\hindsection.\labelvnum]}}}\hfill\ }
 
 \newcommand{\comminfn}{%
@@ -460,7 +456,7 @@
 
 \newcommand{\avacite}[1]{%
 	\medskip%
-	\setlength{\parindent}{1em} %\hspace*{0.45em} in HP4X
+	\setlength{\parindent}{1em} %\hspace*{0.5em} in HP4X
 	\ExecuteMetaData[\commfilename]{tr#1}
 	%\vspace{-3pt}
 	}
@@ -489,8 +485,6 @@
 	\ExecuteMetaData[\commfilename]{trcol}
 	}
 
-%\newcommand{\nocomm}{\footnotetext{\texteng{None.}}}
-%    \TeXtoTEI{nocomm}{}
 
 \newcommand{\closer}{\vspace{-1ex}}
 \newcommand{\lb}{\par}
@@ -506,8 +500,6 @@
 \newcommand{\medialink}[2]{\textcolor{violet}{\underline{#1}}}
 %\TeXtoTEIPat{\medialink {#1}{#2}}{<ref target="/images/#2">#1</ref>}
 \usepackage{url}\def\UrlFont{\sf}
-
-\newcommand{\HP}{\textit{Haṭha\-pra\-dī\-pikā}\xspace}
 
 \newcommand{\alphaOne}{\textalpha\textsubscript{1}}% N3
 \newcommand{\alphaTwo}{\textalpha\textsubscript{2}}% J5

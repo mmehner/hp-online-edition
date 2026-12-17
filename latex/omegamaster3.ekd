@@ -21,19 +21,21 @@
 <2-x-1>{\selectlanguage {sanskrit}\also } \getsiglum {V15,Jyo}</2-x-1>
 <2-x-1>\hskip 0.75em{\selectlanguage {english}\color {blue}\bfseries \LRnum {3.32*3a}~}{\bfseries \selectlanguage {sanskrit}ṣaṇmāsaṃ} \getsiglum {J6,E4,V3,Jyo}\ekdsep </2-x-1>
 <2-x-1>{\selectlanguage {sanskrit}ṣaṇmāsān} \getsiglum {V15}</2-x-1>
-<2-x-1>\hskip 0.75em{\selectlanguage {english}\color {blue}\bfseries \LRnum {3.32*3b}~}{\bfseries \selectlanguage {sanskrit}nityayuktaṃ} \getsiglum {V15,E4,V3}\ekdsep </2-x-1>
-<2-x-1>{\selectlanguage {sanskrit}nityamuktaṃ} \getsiglum {J6}</2-x-1>
-<2-x-1>\ekdsubsep {\selectlanguage {sanskrit}nityaṃ yuktaḥ} \getsiglum {Jyo}</2-x-1>
+<2-x-1>\hskip 0.75em{\selectlanguage {english}\color {blue}\bfseries \LRnum {3.32*3b}~}{\bfseries \selectlanguage {sanskrit}nitya} \getsiglum {J6,V15,E4,V3}\ekdsep </2-x-1>
+<2-x-1>{\selectlanguage {sanskrit}nityaṃ} \getsiglum {Jyo}</2-x-1>
+<2-x-1>\hskip 0.75em{\selectlanguage {english}\color {blue}\bfseries }{\bfseries \selectlanguage {sanskrit}yuktaṃ} \getsiglum {V15,E4,V3}\ekdsep </2-x-1>
+<2-x-1>{\selectlanguage {sanskrit}muktaṃ} \getsiglum {J6}</2-x-1>
+<2-x-1>\ekdsubsep {\selectlanguage {sanskrit}yuktaḥ} \getsiglum {Jyo}</2-x-1>
 <2-x-1>\hskip 0.75em{\selectlanguage {english}\color {blue}\bfseries \LRnum {3.32*3c}~}{\bfseries \selectlanguage {sanskrit}ṣaṇmāsād} \getsiglum {Omega,Jyo}\ekdsep </2-x-1>
 <2-x-1>{\selectlanguage {sanskrit}ṣaṇmāse} \getsiglum {V15}</2-x-1>
 <2-x-1>\hskip 0.75em{\selectlanguage {english}\color {blue}\bfseries }{\bfseries \selectlanguage {sanskrit}mūla} \getsiglum {J6,E4,V3,Jyo}\ekdsep </2-x-1>
 <2-x-1>{\selectlanguage {sanskrit}mūlaṃ} \getsiglum {V15}</2-x-1>
-<2-x-1>\hskip 0.75em{\selectlanguage {english}\color {blue}\bfseries \LRnum {3.32*3d}~}{\bfseries \selectlanguage {sanskrit}śirābandhaḥ} \getsiglum {V15,Jyo}\ekdsep </2-x-1>
-<2-x-1>{\selectlanguage {sanskrit}śarābandhaṃ} \getsiglum {E4ac,V3}</2-x-1>
-<2-x-1>\ekdsubsep {\selectlanguage {sanskrit}śirābandhaṃ} \getsiglum {E4pc}</2-x-1>
-<2-x-1>\ekdsubsep {\selectlanguage {sanskrit}śarabaṃdhaṃ} \getsiglum {J6}</2-x-1>
-<2-x-1>\hskip 0.75em{\selectlanguage {english}\color {blue}\bfseries }{\bfseries \selectlanguage {sanskrit}praṇaśyati} \getsiglum {V15,Jyo}\ekdsep </2-x-1>
-<2-x-1>{\selectlanguage {sanskrit}vinaśyati} \getsiglum {Omega}</2-x-1>
+<2-x-1>\hskip 0.75em{\selectlanguage {english}\color {blue}\bfseries \LRnum {3.32*3d}~}{\bfseries \selectlanguage {sanskrit}śirābandhaṃ} \getsiglum {E4pc}\ekdsep </2-x-1>
+<2-x-1>{\selectlanguage {sanskrit}śarabaṃdhaṃ} \getsiglum {J6}</2-x-1>
+<2-x-1>\ekdsubsep {\selectlanguage {sanskrit}śirābandhaḥ} \getsiglum {V15,Jyo}</2-x-1>
+<2-x-1>\ekdsubsep {\selectlanguage {sanskrit}śarābandhaṃ} \getsiglum {E4ac,V3}</2-x-1>
+<2-x-1>\hskip 0.75em{\selectlanguage {english}\color {blue}\bfseries }{\bfseries \selectlanguage {sanskrit}vinaśyati} \getsiglum {Omega}\ekdsep </2-x-1>
+<2-x-1>{\selectlanguage {sanskrit}praṇaśyati} \getsiglum {V15,Jyo}</2-x-1>
 <3-x-1>{\selectlanguage {english}\color {blue}\bfseries \LRnum {3.32*5}~}</3-x-1>
 <3-x-1>{\selectlanguage {sanskrit}\texteng {=\,\manuref {3.95*2}}}</3-x-1>
 <3-x-1>\hskip 0.75em{\selectlanguage {english}\color {blue}\bfseries \LRnum {3.32*5a}~}{\bfseries \selectlanguage {sanskrit}pramitaṃ} \getsiglum {V3,J6}\ekdsep </3-x-1>
@@ -61,7 +63,7 @@
 <5-x-1>{\selectlanguage {english}\color {blue}\bfseries \LRnum {3.32*11a}~}{\bfseries \selectlanguage {sanskrit}bīja} \getsiglum {E4}\ekdsep </5-x-1>
 <5-x-1>{\selectlanguage {sanskrit}vīya} \getsiglum {V3}</5-x-1>
 <5-x-1>\ekdsubsep {\selectlanguage {sanskrit}vīrya} \getsiglum {J6}</5-x-1>
-<6-x-1>{\selectlanguage {english}\color {blue}\bfseries \LRnum {3.32*12b}~}{\bfseries \selectlanguage {sanskrit}yā citiś carati} \getsiglum {emend}\ekdsep </6-x-1>
+<6-x-1>{\selectlanguage {english}\color {blue}\bfseries \LRnum {3.32*12b}~}{\bfseries \selectlanguage {sanskrit}yā citiś carati} \getsiglum {emend} \texteng {(cf.\,Yoginīhṛdaya)}\ekdsep </6-x-1>
 <6-x-1>{\selectlanguage {sanskrit}yā citaś carati} \getsiglum {E4}</6-x-1>
 <6-x-1>\ekdsubsep {\selectlanguage {sanskrit}yā cittaś carati} \getsiglum {V3}</6-x-1>
 <6-x-1>\ekdsubsep {\selectlanguage {sanskrit}ṇa cittaś carati} \getsiglum {J6}</6-x-1>

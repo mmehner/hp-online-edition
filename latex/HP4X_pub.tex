@@ -50,7 +50,6 @@
 }
 
 \def\commfilename{HP4_comm.tex}
-
 \newcommand{\Xcommcite}[2]{%
   \def\commvnum{#1}%
   \def\labelvnum{\themyvnum}%
@@ -61,15 +60,6 @@
       \ExecuteMetaData[\commfilename]{tr\commvnum}
       }\comminfn
   \end{quote}}
-
-\renewcommand{\trcite}[2]{
-	\myvspace
-	\begin{quote}\textcolor{gray}{%
-	\texteng{(#2)}
-	\ExecuteMetaData[\commfilename]{tr#1}
-    }
-	\end{quote}
-	}
 
 \newcommand{\Xtext}[3]{%
   \ExecuteMetaData[HP4_pub2.tex]{vs#1}%
@@ -91,7 +81,7 @@
 
 \renewcommand{\avacite}[1]{
   \smallskip
-  \hspace*{0.45em}
+  \hspace*{0.5em}
   \textcolor{gray}{\ExecuteMetaData[\commfilename]{tr#1}}
 }
 
@@ -100,13 +90,14 @@
   \avacite{#1}
 }
 
+
 \begin{document}
 \thispagestyle{empty}
 \begin{center}
 \textsf{\large ⟦Appendix A⟧}
 \end{center}
-\section*{\Large Chapter 4 of the Expanded Version}
-\teimute{\extramarksright{Chapter \upshape 4 \scshape of the Expanded Version}}
+\section*{\LARGE Chapter 4 of the Expanded Version}
+\teimute{\extramarksright{Chapter 4 of the Expanded Version}}
 \bigskip
 
 \begin{otherlanguage}{iast}
@@ -114,17 +105,17 @@
 
     % 1
     \Xset{0-1}{hp04_000_1}{1}\newpage
-    \Xset{0-2}{hp04_000_2}{2}%\newpage
-    \Xtext{32}{hp04_032}{3}\newpage
-    \Xtext{33}{hp04_033}{4}\medskip%\newpage
+    \Xset{0-2}{hp04_000_2}{2}\newpage
+    \Xtext{32}{hp04_032}{3}
+    \Xtext{33}{hp04_033}{4}\newpage
     % 5
-    \Xset{0-3}{hp04_000_3}{5}\newpage
-    \Xtext{73}{hp04_073}{6}\medskip%\newpage 
-    \Xset{0-4}{hp04_000_4}{7}\newpage
-    \Xset{0-5}{hp04_000_5}{8}
-    \Xtext{0-6}{hp04_000_6}{9}\trcite{0-6}{9}\newpage% nocomm
+    \Xset{0-3}{hp04_000_3}{5}
+    \Xtext{73}{hp04_073}{6}\newpage 
+    \Xset{0-4}{hp04_000_4}{7}%\newpage
+    \Xset{0-5}{hp04_000_5}{8}\newpage
+    \Xset{0-6}{hp04_000_6}{9}%\newpage
     % 10
-    \Xtext{56}{hp04_056}{10}%\newpage 
+    \Xtext{56}{hp04_056}{10} 
     \Xtext{57}{hp04_057}{11}\newpage
     \Xset{0-7}{hp04_000_7}{12}%\newpage
     \Xset{0-8}{hp04_000_8}{13}\newpage
@@ -162,9 +153,8 @@
     % 40
     \Xtext{8}{hp04_008}{40}\newpage 
     \Xset{11-1}{hp04_011_1}{41}\newpage
-    \Xtext{11-2}{hp04_011_2}{42}\trcite{11-2}{42}%\newpage
-    \Xtext{11-3}{hp04_011_3}{43}\trcite{11-3}{43}\newpage
-        \ \commonly{11-2}{42}\commonly{11-3}{43}\newpage
+    \Xset{11-2}{hp04_011_2}{42}\newpage
+    \Xset{11-3}{hp04_011_3}{43}\newpage%\ \newpage
     \Xset{11-4}{hp04_011_4}{44}\newpage
     % 45
     \Xavaset{11-5a}{hp04_011_5a}%\Xava{11-5a}{hp04_011_5a}\avacite{11-5a}{hp04_011_5a} % khecari
@@ -172,7 +162,7 @@
     \bigskip
 
     \Xset{11-5}{hp04_011_5}{45}%\Xtext{11-5}{hp04_011_5}{45}\Xcommcite{11-5}{hp04_011_5}%\newpage %%% vereinfacht macht es einen Unterschied?
-    \Xtext{11-6}{hp04_011_6}{46}\trcite{11-6}{46}\newpage% \nocomm
+    \Xset{11-6}{hp04_011_6}{46}\newpage
 
 %    \Xtext{11-7}{hp04_011_7}{47}%
 %    \myvspace
@@ -186,43 +176,42 @@
 %    \end{quote}
     \Xset{11-7}{hp04_011_7}{47}
     \Xset{11-8}{hp04_011_8}{48}\newpage
-    \Xset{11-9}{hp04_011_9}{49}\newpage
+    \Xset{11-9}{hp04_011_9}{49}%\newpage
     % 50
-    \Xset{11-10}{hp04_011_10}{50}
-    \Xset{11-11}{hp04_011_11}{51}\newpage
-    \Xset{11-12}{hp04_011_12}{52}
-    \Xset{11-13}{hp04_011_13}{53}\newpage
-    \Xset{11-14}{hp04_011_14}{54}
+    \Xset{11-10}{hp04_011_10}{50}\newpage
+    \Xset{11-11}{hp04_011_11}{51}
+    \Xset{11-12}{hp04_011_12}{52}\newpage
+    \Xset{11-13}{hp04_011_13}{53}
+    \Xset{11-14}{hp04_011_14}{54}\newpage
     % 55
-    \Xset{11-15}{hp04_011_15}{55}\newpage
-    \Xset{11-16}{hp04_011_16}{56}
-    \Xset{11-17}{hp04_011_17}{57}\newpage
-    \Xset{11-18}{hp04_011_18}{58}
-    \smallskip
+    \Xset{11-15}{hp04_011_15}{55}
+    \Xset{11-16}{hp04_011_16}{56}\newpage
+    \Xset{11-17}{hp04_011_17}{57}
+    \Xset{11-18}{hp04_011_18}{58}\newpage
     \Xavaset{11-19a}{hp04_011_19a}%\Xava{11-19a}{hp04_011_19a}\avacite{11-19a}{hp04_011_19a}
 
     \bigskip
 
-    \Xset{11-19}{hp04_011_19}{59}\newpage
+    \Xset{11-19}{hp04_011_19}{59}%\Xtext{11-19}{hp04_011_19}{59}\Xcommcite{11-19}{hp04_011_19}%\newpage
     % 60
-    \Xset{11-20}{hp04_011_20}{60}
-    \Xset{11-21}{hp04_011_21}{61}\newpage
-    \Xset{11-22}{hp04_011_22}{62}%\newpage 
-    \Xset{11-23}{hp04_011_23}{63}\newpage
-    \Xset{11-24}{hp04_011_24}{64}%\newpage 
+    \Xset{11-20}{hp04_011_20}{60}\newpage 
+    \Xset{11-21}{hp04_011_21}{61}%\newpage
+    \Xset{11-22}{hp04_011_22}{62}\newpage 
+    \Xset{11-23}{hp04_011_23}{63}%\newpage
+    \Xset{11-24}{hp04_011_24}{64}\newpage 
     % 65
-    \Xset{11-25}{hp04_011_25}{65}\newpage
-    \Xset{11-26}{hp04_011_26}{66}%\newpage 
-    \Xset{11-27}{hp04_011_27}{67}\newpage
-    \Xset{11-28}{hp04_011_28}{68}%\newpage 
-    \Xtext{11-29}{hp04_011_29}{69}\trcite{11-29}{69}\newpage % \nocomm
+    \Xset{11-25}{hp04_011_25}{65}%\newpage
+    \Xset{11-26}{hp04_011_26}{66}\newpage 
+    \Xset{11-27}{hp04_011_27}{67}%\newpage
+    \Xset{11-28}{hp04_011_28}{68}\newpage 
+    \Xset{11-29}{hp04_011_29}{69}%\newpage
     % 70
     \Xavaset{11-30a}{hp04_011_30a}%\Xava{11-30a}{hp04_011_30a}\avacite{11-30a}{hp04_011_30a}
 
     \bigskip
 
-    \Xtext{11-30}{hp04_011_30}{70}\trcite{11-30}{70}% \nocomm
-    \Xtext{11-31}{hp04_011_31}{71}\trcite{11-31}{71}\newpage % \nocomm
+    \Xset{11-30}{hp04_011_30}{70}%\Xtext{11-30}{hp04_011_30}{70}\Xcommcite{11-30}{hp04_011_30}
+    \Xset{11-31}{hp04_011_31}{71}\newpage 
     \Xtext{12}{hp04_012}{72}
     \Xtext{55}{hp04_055}{73}
     \Xtext{19}{hp04_019}{74}\newpage 
@@ -243,12 +232,10 @@
 
     \bigskip
 
-    \Xtext{27-1}{hp04_027_1}{83}\trcite{27-1}{83} % \
-    
-     
-    \Xtext{36}{hp04_036}{84}
+    \Xset{27-1}{hp04_027_1}{83}%\Xtext{27-1}{hp04_027_1}{83}\Xcommcite{27-1}{hp04_027_1} 
+    \Xtext{36}{hp04_036}{84}\newpage 
     % 85
-    \Xtext{13}{hp04_013}{85}\newpage 
+    \Xtext{13}{hp04_013}{85}
     % \startaltrecension
     % \begin{Xalttlg}
     %   \Xtext{36-1}
@@ -259,23 +246,23 @@
     % \newpage
     \Xtext{38}{hp04_038}{86}
     \Xtext{39}{hp04_039}{87}
-    \Xtext{40}{hp04_040}{88}
+    \Xtext{40}{hp04_040}{88}\newpage 
     \Xtext{41}{hp04_041}{89}
     % 90
-    \Xtext{42}{hp04_042}{90}\newpage 
+    \Xtext{42}{hp04_042}{90}
     \Xtext{43}{hp04_043}{91}
-    \Xtext{44}{hp04_044}{92}
+    \Xtext{44}{hp04_044}{92}\newpage 
     \Xtext{45}{hp04_045}{93}%\newpage 
     \Xtext{14}{hp04_014}{94}
     % 95
-    \Xtext{15}{hp04_015}{95}\newpage 
-    \Xtext{16}{hp04_016}{96}\smallskip
-    \Xava{17a}{hp04_017a}\Xtext{17}{hp04_017}{97}
+    \Xtext{15}{hp04_015}{95}
+    \Xtext{16}{hp04_016}{96}\newpage 
+    \Xava{17a}{hp04_017a}\Xtext{17}{hp04_017}{97}\newpage 
     \Xtext{18}{hp04_018}{98}
-    \Xtext{37}{hp04_037}{99}\newpage 
+    \Xtext{37}{hp04_037}{99}
     % 100
-    \Xtext{46}{hp04_046}{100}
-    \Xtext{47}{hp04_047}{101}\medskip%\newpage
+    \Xtext{46}{hp04_046}{100}\newpage 
+    \Xtext{47}{hp04_047}{101}\medskip
     \Xset{47-1}{hp04_047_1}{102}\newpage 
     \Xtext{49}{hp04_049}{103}
     \Xtext{48}{hp04_048}{104}
@@ -290,16 +277,32 @@
     \Xset{55-2}{hp04_055_2}{111}%\newpage 
     \Xset{55-3}{hp04_055_3}{112}\newpage 
     \Xtext{52}{hp04_052}{113}\medskip
-    \Xset{55-4}{hp04_055_4}{114}
-%    \Xavaset{55-4p}{hp04_055_4p}\newpage
-    \Xava{55-4p}{hp04_055_4p}\smallskip\avacite{55-4p}\newpage
+    \Xset{55-4}{hp04_055_4}{114}%\Xtext{55-4}{hp04_055_4}{114}\Xcommcite{55-4}{hp04_055_4}
+    \Xavaset{55-4p}{hp04_055_4p}\newpage %\Xava{55-4p}{hp04_055_4p}\avacite{55-4p}{hp04_055_4p}
     % 115
-    \Xavaset{55-5a}{hp04_055_5a}% atha rājayogaḥ
-%    \Xava{55-5a}{hp04_055_5a}\avacite{55-5a}%\bigskip
+    \Xavaset{55-5a}{hp04_055_5a}%\Xava{55-5a}{hp04_055_5a}\avacite{55-5a}{hp04_055_5a}
 
     \bigskip
-
-    \Xset{55-5}{hp04_055_5}{115}% yuvā vṛddho
+%    \begin{alttlg}[hp4X_01]
+%	\tl{\app{\lem[nolem]{}
+%		\rdg{\texteng{=\,1.64}}
+%		\rdg[wit={G11,G5}]{\only}
+%		\rdg[wit={N19}]{yathā vṛddho veti}
+%		\rdg[wit={V15}]{yathā vṛddhaiḥ prabhāṣitaṃ}
+%		}%
+%        \pada{yuvā vṛddho'tivṛddho vā} 
+%        \pada{vyādhito durbalo'pi vā/}\\+}
+%    \tl{
+%        \pada{abhyāsāt siddhim āpnoti} 
+%        \pada{sarvayogeṣv atandritaḥ//\versenr}
+%        \\!}
+%    \end{alttlg}
+%    \myvspace	
+%    \begin{quote}\color{gray}
+%      \ExecuteMetaData[HP1_comm.tex]{tr64}%#hp01_064
+%      \texteng{(\themyvnum)}\color{black}
+%    \end{quote}
+    \Xset{55-5}{hp04_055_5}{115}
 
     \Xtext{77}{hp04_077}{116}\newpage
     \Xtext{28}{hp04_028}{117}
@@ -309,7 +312,7 @@
     \Xtext{31}{hp04_031}{120}\newpage
     \Xtext{34}{hp04_034}{121}
     \Xtext{35}{hp04_035}{122}
-    \Xtext{51}{hp04_051}{123}\medskip
+    \Xtext{51}{hp04_051}{123}\newpage
     \Xset{35-1}{hp04_035_1}{124}\newpage
     % 125
     \Xset{35-2}{hp04_035_2}{125}
@@ -320,9 +323,19 @@
     % 130
     \Xtext{76}{hp04_076}{130}\newpage
     \Xset{35-7}{hp04_035_7}{131}\newpage
-    \Xset{35-8}{hp04_035_8}{132}%\newpage
-    \Xtext{75}{hp04_075}{133}\newpage
+    \Xset{35-8}{hp04_035_8}{132}\newpage
+    \Xtext{75}{hp04_075}{133}
     \Xtext{78}{hp04_078}{134}%\newpage 
+
+    % 134*1
+    % \startaltrecension
+    % \begin{Xalttlg}
+    %   \Xtext{78-1}
+    % \end{Xalttlg}
+    % \small
+    % \Xaltcite{78-1}{134*1}
+    % \normalsize
+    % \endaltrecension
 
     \medskip
     \Xtext{col}{hp04_col}{}
